@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <rect width="1200" height="430" fill="#100c08"/>
+  <g stroke="#51483d" stroke-width="2">
+    <line x1="64" y1="76" x2="1136" y2="76"/>
+    <line x1="400" y1="76" x2="400" y2="390"/>
+    <line x1="800" y1="76" x2="800" y2="390"/>
+  </g>
+  <g fill="#d8cdb7" font-family="Georgia,serif">
+    <text x="64" y="52" font-size="13" fill="#9d5a54" letter-spacing="4">SERVICES</text>
+    <text x="64" y="112" font-size="27">Websites &amp; applications</text>
+    <text x="64" y="148" font-family="Georgia,serif" font-size="15" fill="#aa9e89">
+      <tspan x="64" dy="0">I build complete digital products, from</tspan>
+      <tspan x="64" dy="24">intuitive interfaces to reliable data workflows.</tspan>
+    </text>
+    <text x="432" y="52" font-size="13" fill="#9d5a54" letter-spacing="4">AI-ASSISTED BUILDING</text>
+    <text x="432" y="112" font-size="27">Prototype &amp; improve</text>
+    <text x="432" y="148" font-family="Georgia,serif" font-size="15" fill="#aa9e89">
+      <tspan x="432" dy="0">Modern workflows for faster prototypes,</tspan>
+      <tspan x="432" dy="24">with engineering quality and usefulness.</tspan>
+    </text>
+    <text x="832" y="52" font-size="13" fill="#9d5a54" letter-spacing="4">CODING JOURNEY</text>
+  </g>
+  <g fill="#d8cdb7" font-family="Georgia,serif" font-size="16">
+    <text x="832" y="112">First steps</text><text x="832" y="136" fill="#9f927d" font-size="13">Programming &amp; problem-solving</text>
+    <text x="832" y="182">Python &amp; data</text><text x="832" y="206" fill="#9f927d" font-size="13">CLI tools, SQL &amp; analysis</text>
+    <text x="832" y="252">AI-assisted builds</text><text x="832" y="276" fill="#9f927d" font-size="13">Lovable &amp; Base44</text>
+    <text x="832" y="322">Now</text><text x="832" y="346" fill="#9f927d" font-size="13">Building, automating &amp; improving</text>
+  </g>
+</svg>

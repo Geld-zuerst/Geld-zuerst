@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#100c08"/>
+  <g fill="#9d5a54" font-family="Arial,sans-serif" font-size="12" letter-spacing="4"><text x="64" y="45">SELECTED PROJECTS</text></g>
+  <g stroke="#51483d" stroke-width="2"><line x1="64" y1="66" x2="1136" y2="66"/><line x1="600" y1="66" x2="600" y2="740"/></g>
+  <g font-family="Georgia,serif" fill="#d8cdb7">
+    <text x="64" y="120" font-size="27">Flowlytics</text>
+    <text x="64" y="151" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="64">All-in-one productivity &amp; data tracker</tspan><tspan x="64" dy="22">for habits and shared work.</tspan></text>
+    <text x="64" y="205" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">PRODUCTIVITY · HABITS · BASE44</text>
+    <text x="64" y="298" font-size="27">Creonex Command Hub</text>
+    <text x="64" y="329" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="64">Centralized command hub for workflows,</tspan><tspan x="64" dy="22">operations, and tasks.</tspan></text>
+    <text x="64" y="383" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">DASHBOARD · OPS · BASE44</text>
+    <text x="64" y="476" font-size="27">Daily Learning Companion</text>
+    <text x="64" y="507" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="64">Zero-dependency Python CLI with streaks,</tspan><tspan x="64" dy="22">statistics, history and 1,050 topics.</tspan></text>
+    <text x="64" y="561" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">PYTHON · CLI · HABIT TRACKING</text>
+
+    <text x="632" y="120" font-size="27">InfluenceOrbit</text>
+    <text x="632" y="151" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="632">Strategic influencer marketing agency for</tspan><tspan x="632" dy="22">ROI-driven brand campaigns.</tspan></text>
+    <text x="632" y="205" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">MARKETING · INDIA · LOVABLE</text>
+    <text x="632" y="298" font-size="27">Monoline</text>
+    <text x="632" y="329" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="632">Premium performance footwear storefront</tspan><tspan x="632" dy="22">currently in build.</tspan></text>
+    <text x="632" y="383" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">E-COMMERCE · BRAND · LOVABLE</text>
+    <text x="632" y="476" font-size="27">Inventory Management System</text>
+    <text x="632" y="507" font-family="Georgia,serif" font-size="15" fill="#aa9e89"><tspan x="632">Object-oriented Python CLI for stock</tspan><tspan x="632" dy="22">management and synchronized purchases.</tspan></text>
+    <text x="632" y="561" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">PYTHON · CLI · CRUD</text>
+  </g>
+  <g stroke="#51483d" stroke-width="2"><line x1="64" y1="245" x2="568" y2="245"/><line x1="632" y1="245" x2="1136" y2="245"/><line x1="64" y1="423" x2="568" y2="423"/><line x1="632" y1="423" x2="1136" y2="423"/><line x1="64" y1="601" x2="1136" y2="601"/></g>
+  <text x="600" y="665" fill="#9f927d" font-family="Georgia,serif" font-size="17" text-anchor="middle" font-style="italic">Useful digital products built with clear structure and maintainable code.</text>
+  <text x="600" y="710" fill="#9d5a54" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" text-anchor="middle">66 PROJECTS · PYTHON · DATA · AUTOMATION</text>
+</svg>

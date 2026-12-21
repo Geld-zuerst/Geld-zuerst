@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <rect width="1200" height="390" fill="#100c08"/>
+  <rect x="0" y="0" width="1200" height="390" fill="none" stroke="#3a3026" stroke-width="2"/>
+  <circle cx="330" cy="96" r="20" fill="#eee5cb"/>
+  <g stroke="#6f6355" stroke-width="3" fill="none" opacity=".65">
+    <path d="M955 390 C935 315 970 280 990 236 C1010 192 1045 170 1070 104"/>
+    <path d="M990 236 C945 218 915 184 885 150"/>
+    <path d="M1014 180 C1055 170 1085 138 1108 98"/>
+    <path d="M970 290 C925 280 895 255 858 230"/>
+  </g>
+  <text x="64" y="120" fill="#d7c8ab" font-family="Georgia,serif" font-size="14" letter-spacing="5">PYTHON DEVELOPER · PRODUCT BUILDER · INDIA</text>
+  <text x="64" y="205" fill="#d8cdb7" font-family="Georgia,serif" font-size="70">Harsh Tiwari</text>
+  <rect x="485" y="151" width="40" height="40" fill="#9d3f38"/>
+  <text x="505" y="178" fill="#eddbc4" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">HT</text>
+  <text x="64" y="250" fill="#d8cdb7" font-family="Georgia,serif" font-size="19" font-style="italic">I create useful digital products and data tools.</text>
+  <text x="64" y="292" fill="#9f927d" font-family="Georgia,serif" font-size="14">Python · SQL · automation · AI-assisted workflows</text>
+  <line x1="64" y1="334" x2="1136" y2="334" stroke="#51483d"/>
+  <text x="64" y="362" fill="#9f927d" font-family="Arial,sans-serif" font-size="12">PROFILE: PYTHON DEVELOPER &amp; BUILDER   ·   PROJECTS: 66   ·   FOCUS: DATA, AUTOMATION &amp; PRODUCTS</text>
+</svg>
