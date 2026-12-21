@@ -1,171 +1,170 @@
-# Hi, I'm Harsh Tiwari <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+<div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/Geld-zuerst?style=for-the-badge&logo=github)](https://github.com/Geld-zuerst)
-[![Profile views](https://komarev.com/ghpvc/?username=Geld-zuerst&style=for-the-badge&color=0e75b6)](https://github.com/Geld-zuerst)
+# Harsh Tiwari
 
-**Software Engineer** building scalable applications that solve real-world problems.
+### Python Developer · Product Builder · Data Analyst
 
-I enjoy clean code, open source, and continuous learning. My public work spans
-offline-first web applications, Python tooling and CLI applications, data
-analytics, inventory systems, and programming practice.
+**19** · Years Old &nbsp;&nbsp; **2+** · Years Vibe Coding &nbsp;&nbsp; **3×** · Sites Shipped
 
-- GitHub: [@Geld-zuerst](https://github.com/Geld-zuerst)
-- Open to opportunities: [Hireable on GitHub](https://github.com/Geld-zuerst)
-- Public repositories: **13**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-4ade80?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-geld-zuersts-projects.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Geld--zuerst-181717?style=for-the-badge&logo=github)](https://github.com/Geld-zuerst)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshkumartiwari7112/)
 
-## Featured Projects
+</div>
 
-### [KisanDrishti AI](https://github.com/Geld-zuerst/kishandristi)
+> Product builder in progress. Shipping real apps with AI-assisted development while
+> learning Python, data analysis, SQL, and automation from the ground up.
 
-An offline-first, mobile-first crop-health Progressive Web App for farmers.
+## 00 — About Me
 
-- Image quality checks before on-device assessment
-- 4.8 MB FP16 MobileNetV2 ONNX model with WebAssembly inference
-- Service Worker caching for offline use
-- IndexedDB report history
-- Hindi-first interface with English support
-- Optional consent-based Gemini second opinion
-- Safety guardrails and referral guidance
+| | |
+|:--|:--|
+| **Name** | Harsh Tiwari |
+| **Age** | 19 years old |
+| **Role** | Python Developer, Vibe Coder & Data Analyst |
+| **Experience** | 3 months at Creonex as Data Analyst |
+| **Delivery** | 2+ years · Agency-style delivery |
+| **Email** | [harsh.tiwari7112@gmail.com](mailto:harsh.tiwari7112@gmail.com) |
+| **GitHub** | [Geld-zuerst](https://github.com/Geld-zuerst) |
+| **LinkedIn** | [Harsh Kumar Tiwari](https://www.linkedin.com/in/harshkumartiwari7112/) |
 
-**Stack:** TypeScript, PWA, Vite, Workbox, ONNX Runtime Web, IndexedDB  
-**Live:** [kishandristi.vercel.app](https://kishandristi.vercel.app)
+### Fresh Out of Class 12, Fully Focused
 
-### [Daily Learning Companion](https://github.com/Geld-zuerst/Daily-learning-companion)
+Recently completed **Class 12th (PCM)** and am fully focused on building a
+technical career. Strong interest in **technology, problem-solving, and continuous
+learning** — with the work ethic to back it up.
 
-A Python CLI that helps users build a consistent learning habit.
+### Plan First, Then Ship Step by Step
 
-- 1,050+ curated topics across 15 categories
-- Duplicate prevention until topics are completed
-- Learning history and streak tracking
-- Category-wise statistics
-- Zero external dependencies
+When I encounter something unfamiliar, I **create a plan first** — identify what
+I need to learn, then work step by step. This has built strong **analytical and
+self-learning** muscle. Comfortable in both **solo and team** settings, I take
+initiative when needed and adapt quickly — currently learning across programming,
+data, automation, and emerging technology simultaneously.
 
-**Stack:** Python, JSON, command-line interfaces
+### Solve, Impact, Grow
 
-### [Sales Intelligence & Customer Analytics](https://github.com/Geld-zuerst/Sales_Intelligence)
-
-A Python analytics system for cleaning and exploring multi-source sales data.
-
-- Data cleaning and transformation
-- Revenue and profit KPIs
-- RFM customer segmentation
-- Product and regional performance analysis
-- Automated Matplotlib business reports
-
-**Stack:** Python, Pandas, NumPy, Jupyter Notebook, Matplotlib
-
-### [Inventory Management System](https://github.com/Geld-zuerst/Inventory-Management-System)
-
-A modular Python application for managing products and stock.
-
-- Product CRUD and search
-- Stock and purchase management
-- Category and brand records
-- Buying and selling price management
-- Menu-driven command-line interface
-
-**Stack:** Python, object-oriented and modular programming
-
-### [Python Learning Journey](https://github.com/Geld-zuerst/python-learning)
-
-A public notebook-based collection of Python learning work from college.
-
-**Stack:** Jupyter Notebook, Python
-
-## Knowledge & Skills
-
-### Languages
-
-- Python
-- TypeScript
-- JavaScript
-- HTML
-- SQL/data-analysis concepts through analytics work
-
-### Application Development
-
-- Object-oriented and modular Python
-- Command-line applications
-- Progressive Web Apps
-- Offline-first application design
-- Responsive, mobile-first interfaces
-- JSON-based local application state
-
-### Data & Analytics
-
-- Data cleaning and transformation
-- Exploratory analysis
-- Pandas and NumPy
-- RFM segmentation
-- KPI calculation
-- Matplotlib reporting
-- Jupyter Notebook
-
-### AI/ML in Practice
-
-- Browser-side ONNX model inference
-- WebAssembly runtime
-- Model and image quality guardrails
-- On-device privacy-oriented processing
-
-### Developer Practices
-
-- Clean, maintainable code
-- Open-source learning
-- Modular project structure
-- Documentation
-- Git and GitHub
-
-## Public Project Directory
-
-| Project | Type | Primary technology | Summary |
-| --- | --- | --- | --- |
-| [KisanDrishti AI](https://github.com/Geld-zuerst/kishandristi) | Application | TypeScript/PWA | Offline crop-health assistant |
-| [Daily Learning Companion](https://github.com/Geld-zuerst/Daily-learning-companion) | CLI | Python | Daily learning topics and progress tracking |
-| [Sales Intelligence](https://github.com/Geld-zuerst/Sales_Intelligence) | Analytics | Python/Notebook | Sales KPIs and customer segmentation |
-| [Inventory Management System](https://github.com/Geld-zuerst/Inventory-Management-System) | CLI | Python | Product and stock management |
-| [Python Learning](https://github.com/Geld-zuerst/python-learning) | Learning | Jupyter/Python | College Python learning collection |
-| [CodeAtlas](https://github.com/Geld-zuerst/CodeAtlas) | Fork | JavaScript | Code exploration project |
-| [Assignments](https://github.com/Geld-zuerst/Assignments) | Coursework | HTML | Assignment collection |
-| [Practice Programs](https://github.com/Geld-zuerst/PRACTICE-PROGRAMS) | Practice | Python | Programming exercises |
-| [Rock, Paper, Scissors](https://github.com/Geld-zuerst/ROCK-PAPER-AND-SCISSOR-GAME) | Game | Python | Classic game implementation |
-| [Restaurant System](https://github.com/Geld-zuerst/Reastaurent-System) | Application | Python | Restaurant system project |
-| [Mausam](https://github.com/Geld-zuerst/mausam) | Fork | — | Weather companion |
-| [Developer Portfolios](https://github.com/Geld-zuerst/developer-portfolios) | Resource | — | Developer portfolio inspiration |
-
-The repository list above is based on publicly visible GitHub projects. Forked
-repositories are included for transparency.
-
-## GitHub Activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Geld-zuerst&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geld-zuerst&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Geld-zuerst&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</p>
-
-## Achievements & Learning Milestones
-
-- Built a public offline-first PWA with on-device AI inference.
-- Shipped a 1,050-topic Python learning CLI with streak and progress tracking.
-- Developed a multi-source sales analytics pipeline and customer segmentation system.
-- Built modular inventory and restaurant applications.
-- Maintained a public Python learning and practice portfolio.
-
-Education, certifications, awards, professional experience, and private
-projects are not publicly listed in the available profile/repositories, so
-they are not claimed here. These details can be added as verified information
-becomes available.
-
-## Connect
-
-- GitHub: [github.com/Geld-zuerst](https://github.com/Geld-zuerst)
+To become a highly skilled professional who can **solve complex problems**, create
+meaningful impact, and grow into greater responsibilities over time — starting by
+shipping things now.
 
 ---
 
-<p align="center">
-  <i>Clean code • Open source • Continuous learning 🚀</i>
-</p>
+## 01 — Projects
+
+A mix of AI-assisted builds and hand-coded Python — real products, real users,
+learning by shipping.
+
+### Vibe Coded — AI-Assisted Builds
+
+Built end-to-end with AI development tools — idea to live product, fast.
+
+| Project | Description | Built With |
+|:--|:--|:--|
+| [**Flowlytics**](https://flowlytics.base44.app/) | All-in-one productivity and data tracker for habits and team or solo work across five data types. | Base44 · Productivity · Habits |
+| [**InfluenceOrbit**](https://influenceorbit-org.lovable.app/) | India's strategic influencer marketing agency, connecting brands with vetted creators for ROI-driven campaigns. | Lovable · Marketing · India |
+| [**Creonex Command Hub**](https://creonex-command-hub.base44.app/) | Centralized command hub dashboard for workflows, operations, and tasks. | Base44 · Dashboard · Operations |
+| [**Monoline**](https://monoline-1.lovable.app/) | Premium performance footwear brand for running, lifestyle, and trail shoes. Storefront in progress. | Lovable · E-Commerce · Brand |
+
+### Self Coded — Hand-Written Python
+
+Written from scratch — Python logic, structure, and problem-solving.
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| [**Daily Learning Companion**](https://github.com/Geld-zuerst/Daily-learning-companion) | A zero-dependency CLI that serves fresh curated topics and tracks streaks, category statistics, and learning history across 1,050 topics in 15 categories. | Python · CLI · Habit Tracking |
+| [**Inventory Management System**](https://github.com/Geld-zuerst/Inventory-Management-System) | A menu-driven CLI for products, stock counts, purchases, prices, search, updates, and CRUD operations. | Python · CLI · CRUD · OOP |
+| [**Sales Intelligence**](https://github.com/Geld-zuerst/Sales_Intelligence) | Data cleaning, revenue and profit KPIs, RFM customer segmentation, performance analysis, and automated business reports. | Python · Pandas · NumPy · Matplotlib |
+| [**KisanDrishti AI**](https://github.com/Geld-zuerst/kishandristi) | Offline-first crop-health PWA with on-device ONNX inference, report history, and safety guardrails. | TypeScript · PWA · ONNX · IndexedDB |
+
+---
+
+## 02 — Skills
+
+### Proficient
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+
+**Also:** Data Analytics · AI-Assisted Development
+
+### Currently Learning
+
+`JavaScript` · `Full-Stack Development` · `Automation Engineering`
+
+### Core Strengths
+
+- Analytical Thinking
+- Fast Learning
+- Strategic Planning
+- Workflow Analysis
+- Entrepreneurial Mindset
+- Leadership & Initiative
+- Adaptability
+
+---
+
+## 03 — Certifications
+
+| Provider | Credential | Focus | Date |
+|:--|:--|:--|:--|
+| Forage | Data Labeling Job Simulation | Batch Labeling · PII Awareness · QA | June 3, 2026 |
+| BCG × Forage | Introduction to Data for Decision Makers | Data Analysis · Decision Making | May 2026 |
+| Tata × Forage | GenAI Powered Data Analytics | GenAI · Analytics | May 2026 |
+| Deloitte × Forage | Data Analytics Job Simulation | Analytics · Consulting | May 2026 |
+| LetsUpgrade · NSDC · GDG MAD | Automate Everything With n8n | n8n · Automation · Workflows | May 15, 2026 |
+| LetsUpgrade · NSDC · GDG MAD | SQL Bootcamp | SQL · Databases · Queries | May 4–6, 2026 |
+
+---
+
+## 04 — Career Interests
+
+`Full-Stack Development` · `Automation Engineering` · `AI Workflows` ·
+`SaaS Products` · `Dashboards & Analytics` · `Product Engineering` ·
+`Entrepreneurship` · `Data Science`
+
+---
+
+## 05 — Education
+
+### B.Tech
+
+**Quad AI School of Technology & Management**
+Currently pursuing · 2026–2030
+
+### Class 12 — PCM
+
+**Bihar Board · Science Stream**
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Geld-zuerst&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geld-zuerst&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+
+</div>
+
+---
+
+## Let's Build Something Real
+
+Have a project, an idea, or just want to talk shop? I'm all ears.
+
+[![Say Hello](https://img.shields.io/badge/Say_Hello-Email-4ade80?style=for-the-badge)](mailto:harsh.tiwari7112@gmail.com)
+[![GitHub](https://img.shields.io/badge/github.com-Geld--zuerst-181717?style=for-the-badge&logo=github)](https://github.com/Geld-zuerst)
+
+<div align="center">
+
+*Clean code · Real products · Continuous learning 🚀*
+
+</div>
