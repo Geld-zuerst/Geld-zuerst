@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="#f3f1eb"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#171717"/>
+  <text x="64" y="72" fill="#77736b" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="5">PORTFOLIO / 2026</text>
+  <text x="58" y="245" fill="#171717" font-family="Impact,'Arial Black',sans-serif" font-size="176" font-weight="900" letter-spacing="-8">HARSH TIWARI</text>
+  <line x1="64" y1="292" x2="1136" y2="292" stroke="#171717" stroke-width="2"/>
+  <text x="64" y="338" fill="#171717" font-family="Georgia,serif" font-size="28">Python Developer &amp; Product Builder</text>
+  <text x="1136" y="338" fill="#77736b" font-family="Arial,Helvetica,sans-serif" font-size="18" text-anchor="end">INDIA / 19</text>
+  <text x="64" y="382" fill="#171717" font-family="Arial,Helvetica,sans-serif" font-size="18">Useful digital products, data tools, automation &amp; AI-assisted workflows</text>
+</svg>
