@@ -2,12 +2,69 @@
   <rect width="1200" height="390" fill="#100c08"/>
   <rect x="0" y="0" width="1200" height="390" fill="none" stroke="#3a3026" stroke-width="2"/>
   <circle cx="330" cy="96" r="20" fill="#eee5cb"/>
-  <g stroke="#6f6355" stroke-width="3" fill="none" opacity=".65">
-    <path d="M955 390 C935 315 970 280 990 236 C1010 192 1045 170 1070 104"/>
-    <path d="M990 236 C945 218 915 184 885 150"/>
-    <path d="M1014 180 C1055 170 1085 138 1108 98"/>
-    <path d="M970 290 C925 280 895 255 858 230"/>
+
+  <!-- The tree appears before the bird settles. -->
+  <g stroke="#756858" stroke-linecap="round" fill="none" opacity=".82">
+    <g stroke-width="4" stroke-dasharray="420" stroke-dashoffset="420">
+      <path d="M955 390 C935 315 970 280 990 236 C1010 192 1045 170 1070 104"/>
+      <animate attributeName="stroke-dashoffset" from="420" to="0" dur="2.8s" begin=".2s" fill="freeze"/>
+    </g>
+    <g stroke-width="3" stroke-dasharray="180" stroke-dashoffset="180">
+      <path d="M990 236 C945 218 915 184 885 150"/>
+      <path d="M1014 180 C1055 170 1085 138 1108 98"/>
+      <path d="M970 290 C925 280 895 255 858 230"/>
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="1.8s" begin="1.2s" fill="freeze"/>
+    </g>
   </g>
+
+  <!-- Leaves unfurl after the branches grow. -->
+  <g fill="#72745e" stroke="#9a9978" stroke-width=".8" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".7s" begin="3s" fill="freeze"/>
+    <ellipse cx="932" cy="214" rx="18" ry="7" transform="rotate(-28 932 214)">
+      <animateTransform attributeName="transform" type="scale" from=".15" to="1" additive="sum" dur=".8s" begin="3s" fill="freeze"/>
+    </ellipse>
+    <ellipse cx="910" cy="182" rx="17" ry="7" transform="rotate(18 910 182)">
+      <animateTransform attributeName="transform" type="scale" from=".15" to="1" additive="sum" dur=".8s" begin="3.2s" fill="freeze"/>
+    </ellipse>
+    <ellipse cx="1048" cy="168" rx="17" ry="7" transform="rotate(-30 1048 168)">
+      <animateTransform attributeName="transform" type="scale" from=".15" to="1" additive="sum" dur=".8s" begin="3.35s" fill="freeze"/>
+    </ellipse>
+    <ellipse cx="1087" cy="126" rx="16" ry="6" transform="rotate(24 1087 126)">
+      <animateTransform attributeName="transform" type="scale" from=".15" to="1" additive="sum" dur=".8s" begin="3.5s" fill="freeze"/>
+    </ellipse>
+    <ellipse cx="886" cy="244" rx="16" ry="6" transform="rotate(-18 886 244)">
+      <animateTransform attributeName="transform" type="scale" from=".15" to="1" additive="sum" dur=".8s" begin="3.65s" fill="freeze"/>
+    </ellipse>
+  </g>
+
+  <!-- Small blossoms open near the bird's landing point. -->
+  <g fill="#d7d1b8" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="4.1s" fill="freeze"/>
+    <g transform="translate(1018 151)">
+      <circle cx="-5" cy="0" r="5"/><circle cx="5" cy="0" r="5"/><circle cx="0" cy="-5" r="5"/><circle cx="0" cy="5" r="5"/>
+      <circle cx="0" cy="0" r="3" fill="#c79a50"/>
+    </g>
+    <g transform="translate(948 205)">
+      <circle cx="-4" cy="0" r="4"/><circle cx="4" cy="0" r="4"/><circle cx="0" cy="-4" r="4"/><circle cx="0" cy="4" r="4"/>
+      <circle cx="0" cy="0" r="2.5" fill="#c79a50"/>
+    </g>
+  </g>
+
+  <!-- Bird flight. It begins above the right edge and lands on the branch. -->
+  <g fill="#d6d0c2" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".15s" begin=".8s" fill="freeze"/>
+    <animateMotion dur="3.8s" begin=".8s" fill="freeze" path="M1235,55 C1170,5 1120,105 1075,125 C1038,142 1012,157 990,176"/>
+    <ellipse cx="0" cy="0" rx="15" ry="9"/>
+    <path d="M-14 0 L-26 -8 L-18 5 Z" fill="#b6ae9d"/>
+    <circle cx="10" cy="-3" r="6"/>
+    <path d="M15 -4 L23 -1 L15 1 Z" fill="#b78a43"/>
+    <g transform="translate(-2 0)" fill="#9d9a91">
+      <path d="M-4 -3 C-20 -22 -38 -10 -20 3 Z">
+        <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur=".38s" repeatCount="8"/>
+      </path>
+    </g>
+  </g>
+
   <text x="64" y="120" fill="#d7c8ab" font-family="Georgia,serif" font-size="14" letter-spacing="5">PYTHON DEVELOPER · PRODUCT BUILDER · INDIA</text>
   <text x="64" y="205" fill="#d8cdb7" font-family="Georgia,serif" font-size="70">Harsh Tiwari</text>
   <rect x="485" y="151" width="40" height="40" fill="#9d3f38"/>
