@@ -3,16 +3,7 @@
   <rect width="1200" height="390" fill="#100c08"/>
   <rect x="0" y="0" width="1200" height="390" fill="none" stroke="#3a3026" stroke-width="2"/>
 
-  <!-- Soft breathing moon halo and moon -->
-  <circle cx="330" cy="96" r="32" fill="#eee5cb" opacity="0.06">
-    <animate attributeName="r" values="28;38;28" dur="6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.04;0.1;0.04" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="330" cy="96" r="20" fill="#eee5cb" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="1.2s" begin="0.1s" fill="freeze"/>
-  </circle>
-
-  <!-- Subtle ambient ink motes drifting across the night sky -->
+  <!-- Subtle ambient ink motes drifting around the tree -->
   <g fill="#d7d1b8">
     <circle cx="1140" cy="90" r="1.8" opacity="0">
       <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.15;0.82;1" dur="13s" begin="4.2s" repeatCount="indefinite"/>
@@ -42,41 +33,106 @@
     </g>
   </g>
 
-  <!-- Leaves unfurl in place after the branches grow. -->
-  <g fill="#72745e" stroke="#9a9978" stroke-width=".8">
-    <g transform="translate(932 199) rotate(-28)">
+  <!-- Leaves unfurl in place across both ends of the tree, richer along the upper-right branch and crown. -->
+  <g stroke="#9a9978" stroke-width=".8">
+    <!-- Left upper branch -->
+    <g transform="translate(932 199) rotate(-28)" fill="#72745e">
       <ellipse cx="0" cy="0" rx="18" ry="7" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.5s" fill="freeze"/>
-        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.75s" begin="2.5s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.45s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.45s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
       </ellipse>
     </g>
-    <g transform="translate(903 170) rotate(18)">
+    <g transform="translate(903 170) rotate(18)" fill="#72745e">
       <ellipse cx="0" cy="0" rx="17" ry="7" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.7s" fill="freeze"/>
-        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.75s" begin="2.7s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.6s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.6s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
       </ellipse>
     </g>
-    <g transform="translate(1067 148) rotate(-30)">
+    <g transform="translate(882 146) rotate(-42)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.75s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.75s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+
+    <!-- Lower-left branch -->
+    <g transform="translate(911 266) rotate(-18)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="16" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.65s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.65s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(884 246) rotate(-36)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.82s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.82s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(860 227) rotate(14)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.95s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.95s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+
+    <!-- Second end: fuller foliage along upper-right branch & crown tip -->
+    <g transform="translate(1052 167) rotate(36)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="16" ry="6.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.7s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.7s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1067 148) rotate(-30)" fill="#72745e">
       <ellipse cx="0" cy="0" rx="17" ry="7" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.85s" fill="freeze"/>
-        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.75s" begin="2.85s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.8s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.8s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
       </ellipse>
     </g>
-    <g transform="translate(1092 120) rotate(24)">
-      <ellipse cx="0" cy="0" rx="16" ry="6" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.0s" fill="freeze"/>
-        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.75s" begin="3.0s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+    <g transform="translate(1084 134) rotate(28)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="16" ry="6.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.92s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.92s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
       </ellipse>
     </g>
-    <g transform="translate(911 266) rotate(-18)">
+    <g transform="translate(1093 118) rotate(-26)" fill="#72745e">
       <ellipse cx="0" cy="0" rx="16" ry="6" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.15s" fill="freeze"/>
-        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.75s" begin="3.15s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.02s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.02s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1105 107) rotate(18)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.12s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.12s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1114 92) rotate(-46)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="15" ry="5.8" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.22s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.22s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1056 126) rotate(-52)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.98s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.98s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1070 97) rotate(-14)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="16" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.15s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.15s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1081 108) rotate(38)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.26s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.26s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
       </ellipse>
     </g>
   </g>
 
-  <!-- Small blossoms bloom in place near the bird's landing point. -->
+  <!-- Small blossoms bloom in place near the bird's landing point and upper crown. -->
   <g fill="#d7d1b8">
     <g transform="translate(1046 153)">
       <g opacity="0">
@@ -94,14 +150,22 @@
         <circle cx="0" cy="0" r="2.5" fill="#c79a50"/>
       </g>
     </g>
+    <g transform="translate(1098 112)">
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.85s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.8s" begin="3.85s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+        <circle cx="-3.8" cy="0" r="3.8"/><circle cx="3.8" cy="0" r="3.8"/><circle cx="0" cy="-3.8" r="3.8"/><circle cx="0" cy="3.8" r="3.8"/>
+        <circle cx="0" cy="0" r="2.2" fill="#c79a50"/>
+      </g>
+    </g>
   </g>
 
-  <!-- Bird flight: enters above the right edge and perches on the upper branch fork. -->
+  <!-- Bird flight: enters from the left edge, glides above the text, and perches on the upper branch fork. -->
   <g fill="#d6d0c2" opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="0.8s" fill="freeze"/>
-    <animateMotion dur="3.6s" begin="0.8s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M1235,55 C1172,8 1126,94 1084,124 C1054,146 1040,160 1025,170"/>
+    <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="0.6s" fill="freeze"/>
+    <animateMotion dur="3.9s" begin="0.6s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M-35,72 C210,18 470,42 690,82 C845,112 955,142 1025,170"/>
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="3.2s" begin="4.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="3.2s" begin="4.7s" repeatCount="indefinite"/>
       <ellipse cx="0" cy="0" rx="15" ry="9"/>
       <path d="M-14 0 L-26 -8 L-18 5 Z" fill="#b6ae9d"/>
       <circle cx="10" cy="-3" r="6"/>
@@ -109,7 +173,7 @@
       <circle cx="12" cy="-4" r="1.2" fill="#100c08"/>
       <g transform="translate(-2 0)" fill="#9d9a91">
         <path d="M-4 -3 C-20 -22 -38 -10 -20 3 Z">
-          <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur="0.38s" begin="0.8s" repeatCount="9"/>
+          <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur="0.36s" begin="0.6s" repeatCount="11"/>
         </path>
       </g>
     </g>

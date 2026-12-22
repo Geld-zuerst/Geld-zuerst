@@ -28,6 +28,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/harsh-stats.svg">
+    <img src="assets/harsh-stats.svg" width="100%" alt="Auto-synced GitHub stats and contributions for Geld-zuerst">
+  </picture>
+</p>
+
 <details>
 <summary><b>The same, in plain text</b></summary>
 
@@ -66,6 +73,10 @@ I’m a 19-year-old product builder focused on Python, data analysis, SQL, autom
 > “Plan first, learn fast, then ship step by step.”
 
 **Coding journey:** first steps; Python; data; AI-assisted builds; now building, automating and improving every day.
+
+## GitHub stats
+
+Live contribution calendar, repositories, stars, streak, and top languages for [@Geld-zuerst](https://github.com/Geld-zuerst), auto-synced daily via GitHub Actions.
 
 ## Contact
 
