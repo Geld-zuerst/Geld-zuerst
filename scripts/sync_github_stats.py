@@ -576,12 +576,25 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
         (916, 318, -20, 17, 6.5, t["leaf_1"], 2.12),
         (884, 294, -36, 15, 5.8, t["leaf_2"], 2.25),
         (856, 272, 18, 14, 5.5, t["leaf_3"], 2.36),
-        # Right middle spray
+        # Right middle spray (second end) — lush extended foliage
         (1042, 254, 42, 17, 6.4, t["leaf_1"], 2.15),
+        (1056, 270, -18, 15, 5.8, t["leaf_3"], 2.21),
         (1062, 238, -26, 16, 6, t["leaf_2"], 2.26),
+        (1078, 250, 32, 16, 6, t["leaf_1"], 2.31),
         (1082, 224, 30, 15, 5.8, t["leaf_3"], 2.36),
+        (1098, 238, -24, 15, 5.6, t["leaf_2"], 2.41),
         (1100, 206, -38, 14, 5.4, t["leaf_1"], 2.46),
-        # Upper trunk / crown spine
+        (1118, 218, 26, 15, 5.7, t["leaf_3"], 2.50),
+        (1122, 194, -22, 14, 5.4, t["leaf_2"], 2.55),
+        (1138, 202, 34, 13.5, 5.2, t["leaf_1"], 2.60),
+        (1144, 180, -32, 12.5, 4.8, t["leaf_3"], 2.64),
+        # Lower-right secondary twig (second end)
+        (1038, 308, 28, 16, 6, t["leaf_2"], 2.28),
+        (1060, 298, -32, 15.5, 5.8, t["leaf_1"], 2.35),
+        (1082, 286, 22, 15, 5.6, t["leaf_3"], 2.42),
+        (1104, 274, -28, 14, 5.4, t["leaf_2"], 2.49),
+        (1122, 260, 36, 13, 5, t["leaf_1"], 2.56),
+        # Upper trunk / crown spine (fuller second-end tip)
         (1038, 198, -50, 16, 6, t["leaf_2"], 2.32),
         (1058, 184, 28, 16, 6.2, t["leaf_1"], 2.42),
         (1076, 166, -30, 17, 6.5, t["leaf_3"], 2.50),
@@ -589,7 +602,11 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
         (1104, 136, -42, 15, 5.8, t["leaf_1"], 2.66),
         (1118, 122, 34, 15, 5.6, t["leaf_3"], 2.74),
         (1130, 110, -28, 14, 5.4, t["leaf_2"], 2.82),
+        (1136, 130, 44, 15, 5.6, t["leaf_1"], 2.85),
         (1144, 100, 20, 13, 5, t["leaf_1"], 2.90),
+        (1154, 114, -36, 13.5, 5.2, t["leaf_3"], 2.94),
+        (1162, 96, 30, 13, 4.8, t["leaf_2"], 2.98),
+        (1170, 86, -24, 12, 4.6, t["leaf_1"], 3.02),
         # Upper-left delicate twig off crown
         (1018, 162, -24, 15, 5.8, t["leaf_1"], 2.52),
         (1002, 146, 32, 14, 5.4, t["leaf_3"], 2.62),
@@ -606,6 +623,8 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
         render_blossom(1102, 144, 4.4, t["blossom"], t["gold"], 3.18),
         render_blossom(882, 186, 3.8, t["blossom"], t["gold"], 3.30),
         render_blossom(1078, 226, 4.0, t["blossom"], t["gold"], 3.42),
+        render_blossom(1126, 198, 4.1, t["blossom"], t["gold"], 3.50),
+        render_blossom(1096, 278, 3.9, t["blossom"], t["gold"], 3.58),
     ])
 
     # ---- Selected projects (2x3 open editorial grid) ----
@@ -947,7 +966,8 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
       </g>
       <g stroke-width="2.8" stroke-dasharray="200" stroke-dashoffset="200">
         <path d="M1002 292 C956 270 924 236 878 186"/>
-        <path d="M1032 248 C1064 236 1086 218 1108 196"/>
+        <path d="M1023 248 C1064 236 1106 216 1144 184"/>
+        <path d="M990 322 C1040 310 1082 288 1122 260"/>
         <path d="M982 344 C938 332 904 308 860 274"/>
         <path d="M1050 198 C1024 176 1006 154 982 134"/>
         <animate attributeName="stroke-dashoffset" from="200" to="0" dur="1.45s" begin="0.95s" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1" fill="freeze"/>
@@ -960,12 +980,12 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
     <!-- Blossoms -->
 {blossoms_svg}
 
-    <!-- Flying bird settles delicately onto the upper fork -->
+    <!-- Flying bird enters from the left edge and settles delicately onto the upper fork -->
     <g fill="{t["bird_body"]}" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.55s" fill="freeze"/>
-      <animateMotion dur="3.4s" begin="0.55s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M1238,108 C1130,68 996,86 912,130 C852,162 946,198 1030,224"/>
-      <g transform="scale(-1 1)">
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.6;0 0" dur="3.4s" begin="4.1s" repeatCount="indefinite"/>
+      <animateMotion dur="3.6s" begin="0.55s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M-40,104 C190,78 460,84 710,108 C840,122 938,172 1028,224"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.6;0 0" dur="3.4s" begin="4.3s" repeatCount="indefinite"/>
         <ellipse cx="0" cy="0" rx="14.5" ry="8.5"/>
         <path d="M-13 0 L-25 -7.5 L-17 5 Z" fill="{t["bird_tail"]}"/>
         <circle cx="9.5" cy="-3" r="5.6"/>
@@ -973,7 +993,7 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
         <circle cx="11.5" cy="-4" r="1.2" fill="{t["bird_eye"]}"/>
         <g transform="translate(-2 0)" fill="{t["bird_wing"]}">
           <path d="M-4 -3 C-19 -21 -36 -9 -19 3 Z">
-            <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur="0.34s" begin="0.55s" repeatCount="10"/>
+            <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur="0.34s" begin="0.55s" repeatCount="11"/>
           </path>
         </g>
       </g>
