@@ -554,7 +554,7 @@ def render_pills(items: list[str], x0: float, y0: float, max_w: float, t: dict) 
 
 def render_svg(stats: dict, theme_name: str = "dark") -> str:
     t = THEMES[theme_name]
-    w, h = 1200, 2046
+    w, h = 1200, 2170
     mx = 64
     rx = 1136
     cw = rx - mx  # 1072
@@ -876,13 +876,46 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
     source_label = html.escape(stats.get("source", "GITHUB ACTIONS"))
     footer_sync = f"SYNCED {updated_label} · {source_label}"
 
+    # ---- Quick links & directory strip (moved from README into SVG) ----
+    directory_links = [
+        ("Flowlytics", "https://flowlytics.base44.app/", t["accent"]),
+        ("InfluenceOrbit", "https://influenceorbit-org.lovable.app", t["accent"]),
+        ("Creonex", "https://creonex-command-hub.base44.app", t["accent"]),
+        ("Monoline", "https://monoline-1.lovable.app", t["gold"]),
+        ("Daily Learning", "https://github.com/Geld-zuerst/Daily-learning-companion", t["ink_muted"]),
+        ("Inventory CLI", "https://github.com/Geld-zuerst/Inventory-Management-System", t["ink_muted"]),
+        ("Email", "mailto:harsh.tiwari7112@gmail.com", t["accent"]),
+        ("GitHub", f"https://github.com/{user}", t["ink_soft"]),
+    ]
+    link_gap = 12.0
+    pill_h = 30.0
+    pill_widths = [max(72.0, len(lbl) * 6.5 + 38.0) for lbl, _, _ in directory_links]
+    total_links_w = sum(pill_widths) + link_gap * (len(directory_links) - 1)
+    link_x = mx + (cw - total_links_w) / 2.0
+    link_y = 2040.0
+    directory_svg_parts = []
+    for (lbl, href, dot_color), pw in zip(directory_links, pill_widths):
+        safe_href = html.escape(href, quote=True)
+        safe_lbl = html.escape(lbl)
+        directory_svg_parts.append(
+            f'    <a href="{safe_href}" target="_blank">'
+            f'<rect x="{link_x:.1f}" y="{link_y:.1f}" width="{pw:.1f}" height="{pill_h:.1f}" rx="15" '
+            f'fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
+            f'<circle cx="{link_x + 14.0:.1f}" cy="{link_y + pill_h / 2:.1f}" r="2.8" fill="{dot_color}"/>'
+            f'<text x="{link_x + 24.0:.1f}" y="{link_y + 19.0:.1f}" fill="{t["ink_soft"]}" '
+            f'font-family="{sans}" font-size="11.5">{safe_lbl}</text>'
+            f'</a>'
+        )
+        link_x += pw + link_gap
+    directory_svg = "\n".join(directory_svg_parts)
+
     # Corner registration ticks for editorial print finish
     ticks_svg = (
         f'<g stroke="{t["accent"]}" stroke-width="1.2" opacity="0.55">'
         f'<path d="M18 32 L18 18 L32 18" fill="none"/>'
         f'<path d="M1168 18 L1182 18 L1182 32" fill="none"/>'
-        f'<path d="M18 2014 L18 2028 L32 2028" fill="none"/>'
-        f'<path d="M1168 2028 L1182 2028 L1182 2014" fill="none"/>'
+        f'<path d="M18 {h - 32} L18 {h - 18} L32 {h - 18}" fill="none"/>'
+        f'<path d="M1168 {h - 18} L1182 {h - 18} L1182 {h - 32}" fill="none"/>'
         f'</g>'
     )
 
@@ -893,7 +926,7 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
       <stop offset="0%" stop-color="{t["bg_glow"]}" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="{t["bg"]}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="stats-glow" cx="50%" cy="84%" r="48%">
+    <radialGradient id="stats-glow" cx="50%" cy="79%" r="45%">
       <stop offset="0%" stop-color="{t["bg_glow"]}" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="{t["bg"]}" stop-opacity="0"/>
     </radialGradient>
@@ -1218,13 +1251,22 @@ def render_svg(stats: dict, theme_name: str = "dark") -> str:
 {chr(10).join(lang_legend_parts)}
   </g>
 
+  <!-- ================= LINKS & DIRECTORY ================= -->
+  <line x1="64" y1="1982" x2="1136" y2="1982" stroke="{t["rule"]}" stroke-width="1.2"/>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="1.35s" fill="freeze"/>
+    <text x="64" y="2020" fill="{t["accent"]}" font-family="{sans}" font-size="10.5" letter-spacing="2.8">07 · LINKS &amp; DIRECTORY</text>
+    <text x="1136" y="2020" fill="{t["ink_muted"]}" font-family="{sans}" font-size="10" letter-spacing="2.1" text-anchor="end">LIVE BUILDS  ·  SOURCE CODE  ·  CONTACT</text>
+{directory_svg}
+  </g>
+
   <!-- ================= FOOTER / COLOPHON ================= -->
-  <line x1="64" y1="1982" x2="1136" y2="1982" stroke="{t["rule"]}" stroke-width="1"/>
+  <line x1="64" y1="2104" x2="1136" y2="2104" stroke="{t["rule"]}" stroke-width="1"/>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.45s" fill="freeze"/>
-    <text x="64" y="2012" fill="{t["ink_muted"]}" font-family="{sans}" font-size="10.5" letter-spacing="1.2">Harsh Tiwari · 19 · Product Builder · India</text>
-    <text x="600" y="2012" fill="{t["ink_soft"]}" font-family="{mono}" font-size="10.5" text-anchor="middle">harsh.tiwari7112@gmail.com</text>
-    <text x="1136" y="2012" fill="{t["ink_muted"]}" font-family="{mono}" font-size="10" text-anchor="end">{footer_sync}</text>
+    <text x="64" y="2134" fill="{t["ink_muted"]}" font-family="{sans}" font-size="10.5" letter-spacing="1.2">Harsh Tiwari · 19 · Product Builder · India</text>
+    <text x="600" y="2134" fill="{t["ink_soft"]}" font-family="{mono}" font-size="10.5" text-anchor="middle">harsh.tiwari7112@gmail.com</text>
+    <text x="1136" y="2134" fill="{t["ink_muted"]}" font-family="{mono}" font-size="10" text-anchor="end">{footer_sync}</text>
   </g>
 </svg>
 '''
