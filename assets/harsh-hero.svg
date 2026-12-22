@@ -76,6 +76,42 @@
     </g>
 
     <!-- Second end: fuller foliage along upper-right branch & crown tip -->
+    <g transform="translate(1018 190) rotate(52)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="17" ry="6.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.62s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.62s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1032 180) rotate(-38)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="16" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.72s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.72s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1043 172) rotate(24)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.82s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="2.82s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1122 86) rotate(-58)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="15" ry="6" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.32s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.32s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1132 78) rotate(32)" fill="#72745e">
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.38s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.38s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
+    <g transform="translate(1140 68) rotate(-28)" fill="#5f664f">
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="3.44s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.7s" begin="3.44s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </ellipse>
+    </g>
     <g transform="translate(1052 167) rotate(36)" fill="#5f664f">
       <ellipse cx="0" cy="0" rx="16" ry="6.5" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="2.7s" fill="freeze"/>
@@ -160,11 +196,11 @@
     </g>
   </g>
 
-  <!-- Bird flight: enters from the left edge, glides above the text, and perches on the upper branch fork. -->
+  <!-- Bird flight: enters from the right edge, glides across the upper crown, and perches on the upper branch fork. -->
   <g fill="#d6d0c2" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="0.6s" fill="freeze"/>
-    <animateMotion dur="3.9s" begin="0.6s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M-35,72 C210,18 470,42 690,82 C845,112 955,142 1025,170"/>
-    <g>
+    <animateMotion dur="3.9s" begin="0.6s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M1235,55 C1110,18 985,35 895,78 C830,110 940,145 1025,170"/>
+    <g transform="scale(-1 1)">
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="3.2s" begin="4.7s" repeatCount="indefinite"/>
       <ellipse cx="0" cy="0" rx="15" ry="9"/>
       <path d="M-14 0 L-26 -8 L-18 5 Z" fill="#b6ae9d"/>
@@ -190,19 +226,6 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.42s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.85s" begin="0.42s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
     <text x="64" y="205" fill="#d8cdb7" font-family="Georgia,serif" font-size="70">Harsh Tiwari</text>
-  </g>
-
-  <!-- Seal stamp settles into place with a slight press -->
-  <g transform="translate(505 171)">
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.45;1" dur="0.6s" begin="0.82s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="scale" values="1.42;0.95;1" keyTimes="0;0.65;1" calcMode="spline" keySplines="0.22 1 0.36 1;0.22 1 0.36 1" dur="0.6s" begin="0.82s" fill="freeze"/>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-8;2;0" keyTimes="0;0.65;1" calcMode="spline" keySplines="0.22 1 0.36 1;0.22 1 0.36 1" dur="0.6s" begin="0.82s" fill="freeze"/>
-        <rect x="-20" y="-20" width="40" height="40" fill="#9d3f38"/>
-        <text x="0" y="7" fill="#eddbc4" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">HT</text>
-      </g>
-    </g>
   </g>
 
   <g opacity="0">

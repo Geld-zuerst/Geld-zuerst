@@ -28,12 +28,16 @@
   </picture>
 </p>
 
+## Animated GitHub stats
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/harsh-stats.svg">
-    <img src="assets/harsh-stats.svg" width="100%" alt="Auto-synced GitHub stats and contributions for Geld-zuerst">
+    <img src="assets/harsh-stats.svg" width="100%" alt="Self-synced GitHub stats and contributions for Geld-zuerst">
   </picture>
 </p>
+
+<p align="center"><sub>Daily, automatically self-synced by GitHub Actions.</sub></p>
 
 <details>
 <summary><b>The same, in plain text</b></summary>
