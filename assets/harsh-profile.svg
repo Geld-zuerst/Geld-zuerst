@@ -1,0 +1,543 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2046" viewBox="0 0 1200 2046" role="img" aria-label="Harsh Tiwari — Portfolio and live GitHub stats for Geld-zuerst">
+  <title>Harsh Tiwari — Python Developer, Product Builder &amp; Live GitHub Stats</title>
+  <defs>
+    <radialGradient id="hero-glow" cx="84%" cy="12%" r="36%">
+      <stop offset="0%" stop-color="#231911" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f0b08" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stats-glow" cx="50%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#231911" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0f0b08" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="lang-bar-clip">
+      <rect x="64.0" y="1924.0" width="0" height="9.0" rx="4.5">
+        <animate attributeName="width" from="0" to="1072.0" dur="1.1s" begin="1.35s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="hero-clip">
+      <rect x="0" y="66" width="1200" height="390"/>
+    </clipPath>
+  </defs>
+
+  <!-- Unified continuous editorial canvas -->
+  <rect width="1200" height="2046" fill="#0f0b08"/>
+  <rect width="1200" height="2046" fill="url(#hero-glow)"/>
+  <rect width="1200" height="2046" fill="url(#stats-glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="2044.5" fill="none" stroke="#30271f" stroke-width="1.5"/>
+  <rect x="18" y="18" width="1164" height="2010" fill="none" stroke="#201913" stroke-width="1"/>
+  <g stroke="#b8645b" stroke-width="1.2" opacity="0.55"><path d="M18 32 L18 18 L32 18" fill="none"/><path d="M1168 18 L1182 18 L1182 32" fill="none"/><path d="M18 2014 L18 2028 L32 2028" fill="none"/><path d="M1168 2028 L1182 2028 L1182 2014" fill="none"/></g>
+
+  <!-- ================= MASTHEAD BAR ================= -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.05s" fill="freeze"/>
+    <circle cx="69" cy="43.5" r="3.5" fill="#b8645b">
+      <animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="82" y="47" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.6">PORTFOLIO  ·  EDITION 2026</text>
+    <text x="1136" y="47" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.2" text-anchor="end">GELD-ZUERST  ·  INDIA  ·  OPEN TO COLLABORATE</text>
+  </g>
+  <line x1="64" y1="66" x2="1136" y2="66" stroke="#4a3f34" stroke-width="1" stroke-dasharray="1072" stroke-dashoffset="1072">
+    <animate attributeName="stroke-dashoffset" from="1072" to="0" dur="0.9s" begin="0.05s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+  </line>
+
+  <!-- ================= HERO ================= -->
+  <g clip-path="url(#hero-clip)">
+    <!-- Ambient drifting ink motes -->
+    <g fill="#c99d56">
+      <circle cx="1142" cy="112" r="1.7" opacity="0">
+        <animate attributeName="opacity" values="0;0.42;0.42;0" keyTimes="0;0.15;0.82;1" dur="13s" begin="3.6s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-220 155" dur="13s" begin="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1078" cy="168" r="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;0.34;0.34;0" keyTimes="0;0.18;0.8;1" dur="15s" begin="5.0s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-260 120" dur="15s" begin="5.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="980" cy="212" r="1.3" opacity="0">
+        <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.2;0.78;1" dur="12s" begin="6.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-190 95" dur="12s" begin="6.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Drifting falling blossoms -->
+    <g fill="#e2d8c3">
+      <ellipse cx="1064" cy="196" rx="4.2" ry="2.2" opacity="0">
+        <animate attributeName="opacity" values="0;0.75;0.7;0" keyTimes="0;0.12;0.8;1" dur="11s" begin="4.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-85 92;-175 186;-235 255" dur="11s" begin="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="1116" cy="146" rx="3.8" ry="2" opacity="0">
+        <animate attributeName="opacity" values="0;0.65;0.6;0" keyTimes="0;0.14;0.82;1" dur="14s" begin="7.4s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;-70 110;-165 210;-215 305" dur="14s" begin="7.4s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <!-- Organic ink branch & twigs -->
+    <g stroke="#6c5f50" stroke-linecap="round" fill="none" opacity="0.88">
+      <g stroke-width="4.2" stroke-dasharray="460" stroke-dashoffset="460">
+        <path d="M976 458 C954 385 984 344 1002 292 C1020 240 1054 206 1094 142 C1114 114 1134 102 1152 94"/>
+        <animate attributeName="stroke-dashoffset" from="460" to="0" dur="2.1s" begin="0.15s" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1" fill="freeze"/>
+      </g>
+      <g stroke-width="2.8" stroke-dasharray="200" stroke-dashoffset="200">
+        <path d="M1002 292 C956 270 924 236 878 186"/>
+        <path d="M1032 248 C1064 236 1086 218 1108 196"/>
+        <path d="M982 344 C938 332 904 308 860 274"/>
+        <path d="M1050 198 C1024 176 1006 154 982 134"/>
+        <animate attributeName="stroke-dashoffset" from="200" to="0" dur="1.45s" begin="0.95s" calcMode="spline" keyTimes="0;1" keySplines="0.25 0.1 0.25 1" fill="freeze"/>
+      </g>
+    </g>
+
+    <!-- Multi-toned sage foliage -->
+    <g transform="translate(940.0 250.0) rotate(-32.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="18.0" ry="7.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="1.95s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="1.95s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(910.0 218.0) rotate(16.0)" fill="#596047"><ellipse cx="0" cy="0" rx="17.0" ry="6.8" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.08s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.08s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(886.0 190.0) rotate(-40.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="15.0" ry="6.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.20s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.20s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(868.0 172.0) rotate(24.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="13.0" ry="5.2" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.30s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.30s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(916.0 318.0) rotate(-20.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="17.0" ry="6.5" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.12s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.12s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(884.0 294.0) rotate(-36.0)" fill="#596047"><ellipse cx="0" cy="0" rx="15.0" ry="5.8" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.25s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.25s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(856.0 272.0) rotate(18.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="14.0" ry="5.5" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.36s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.36s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1042.0 254.0) rotate(42.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="17.0" ry="6.4" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.15s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.15s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1062.0 238.0) rotate(-26.0)" fill="#596047"><ellipse cx="0" cy="0" rx="16.0" ry="6.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.26s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.26s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1082.0 224.0) rotate(30.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="15.0" ry="5.8" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.36s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.36s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1100.0 206.0) rotate(-38.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="14.0" ry="5.4" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.46s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.46s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1038.0 198.0) rotate(-50.0)" fill="#596047"><ellipse cx="0" cy="0" rx="16.0" ry="6.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.32s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.32s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1058.0 184.0) rotate(28.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="16.0" ry="6.2" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.42s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.42s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1076.0 166.0) rotate(-30.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="17.0" ry="6.5" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.50s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.50s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1092.0 152.0) rotate(24.0)" fill="#596047"><ellipse cx="0" cy="0" rx="16.0" ry="6.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.58s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.58s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1104.0 136.0) rotate(-42.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="15.0" ry="5.8" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.66s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.66s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1118.0 122.0) rotate(34.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="15.0" ry="5.6" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.74s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.74s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1130.0 110.0) rotate(-28.0)" fill="#596047"><ellipse cx="0" cy="0" rx="14.0" ry="5.4" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.82s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.82s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1144.0 100.0) rotate(20.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="13.0" ry="5.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.90s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.90s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1018.0 162.0) rotate(-24.0)" fill="#74795f"><ellipse cx="0" cy="0" rx="15.0" ry="5.8" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.52s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.52s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(1002.0 146.0) rotate(32.0)" fill="#8b9072"><ellipse cx="0" cy="0" rx="14.0" ry="5.4" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.62s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.62s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+    <g transform="translate(986.0 136.0) rotate(-38.0)" fill="#596047"><ellipse cx="0" cy="0" rx="13.0" ry="5.0" stroke="#9da184" stroke-width="0.7" opacity="0"><animate attributeName="opacity" from="0" to="0.96" dur="0.55s" begin="2.72s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.08" to="1" dur="0.72s" begin="2.72s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/></ellipse></g>
+
+    <!-- Blossoms -->
+    <g transform="translate(1046.0 206.0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.85s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.85s" begin="2.85s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/><g fill="#e2d8c3"><ellipse cx="0" cy="-4.94" rx="3.22" ry="4.42" transform="rotate(0)"/><ellipse cx="0" cy="-4.94" rx="3.22" ry="4.42" transform="rotate(72)"/><ellipse cx="0" cy="-4.94" rx="3.22" ry="4.42" transform="rotate(144)"/><ellipse cx="0" cy="-4.94" rx="3.22" ry="4.42" transform="rotate(216)"/><ellipse cx="0" cy="-4.94" rx="3.22" ry="4.42" transform="rotate(288)"/></g><circle cx="0" cy="0" r="2.50" fill="#c99d56"/></g></g>
+    <g transform="translate(948.0 268.0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.05s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.85s" begin="3.05s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/><g fill="#e2d8c3"><ellipse cx="0" cy="-4.37" rx="2.85" ry="3.91" transform="rotate(0)"/><ellipse cx="0" cy="-4.37" rx="2.85" ry="3.91" transform="rotate(72)"/><ellipse cx="0" cy="-4.37" rx="2.85" ry="3.91" transform="rotate(144)"/><ellipse cx="0" cy="-4.37" rx="2.85" ry="3.91" transform="rotate(216)"/><ellipse cx="0" cy="-4.37" rx="2.85" ry="3.91" transform="rotate(288)"/></g><circle cx="0" cy="0" r="2.21" fill="#c99d56"/></g></g>
+    <g transform="translate(1102.0 144.0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.18s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.85s" begin="3.18s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/><g fill="#e2d8c3"><ellipse cx="0" cy="-4.18" rx="2.73" ry="3.74" transform="rotate(0)"/><ellipse cx="0" cy="-4.18" rx="2.73" ry="3.74" transform="rotate(72)"/><ellipse cx="0" cy="-4.18" rx="2.73" ry="3.74" transform="rotate(144)"/><ellipse cx="0" cy="-4.18" rx="2.73" ry="3.74" transform="rotate(216)"/><ellipse cx="0" cy="-4.18" rx="2.73" ry="3.74" transform="rotate(288)"/></g><circle cx="0" cy="0" r="2.11" fill="#c99d56"/></g></g>
+    <g transform="translate(882.0 186.0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.30s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.85s" begin="3.30s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/><g fill="#e2d8c3"><ellipse cx="0" cy="-3.61" rx="2.36" ry="3.23" transform="rotate(0)"/><ellipse cx="0" cy="-3.61" rx="2.36" ry="3.23" transform="rotate(72)"/><ellipse cx="0" cy="-3.61" rx="2.36" ry="3.23" transform="rotate(144)"/><ellipse cx="0" cy="-3.61" rx="2.36" ry="3.23" transform="rotate(216)"/><ellipse cx="0" cy="-3.61" rx="2.36" ry="3.23" transform="rotate(288)"/></g><circle cx="0" cy="0" r="1.82" fill="#c99d56"/></g></g>
+    <g transform="translate(1078.0 226.0)"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.42s" fill="freeze"/><animateTransform attributeName="transform" type="scale" from="0.1" to="1" dur="0.85s" begin="3.42s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/><g fill="#e2d8c3"><ellipse cx="0" cy="-3.80" rx="2.48" ry="3.40" transform="rotate(0)"/><ellipse cx="0" cy="-3.80" rx="2.48" ry="3.40" transform="rotate(72)"/><ellipse cx="0" cy="-3.80" rx="2.48" ry="3.40" transform="rotate(144)"/><ellipse cx="0" cy="-3.80" rx="2.48" ry="3.40" transform="rotate(216)"/><ellipse cx="0" cy="-3.80" rx="2.48" ry="3.40" transform="rotate(288)"/></g><circle cx="0" cy="0" r="1.92" fill="#c99d56"/></g></g>
+
+    <!-- Flying bird settles delicately onto the upper fork -->
+    <g fill="#dbd4c4" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.55s" fill="freeze"/>
+      <animateMotion dur="3.4s" begin="0.55s" calcMode="spline" keyTimes="0;1" keySplines="0.22 0.61 0.36 1" fill="freeze" path="M1238,108 C1130,68 996,86 912,130 C852,162 946,198 1030,224"/>
+      <g transform="scale(-1 1)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.6;0 0" dur="3.4s" begin="4.1s" repeatCount="indefinite"/>
+        <ellipse cx="0" cy="0" rx="14.5" ry="8.5"/>
+        <path d="M-13 0 L-25 -7.5 L-17 5 Z" fill="#b8b09e"/>
+        <circle cx="9.5" cy="-3" r="5.6"/>
+        <path d="M14 -4 L22 -1.2 L14 1 Z" fill="#c99d56"/>
+        <circle cx="11.5" cy="-4" r="1.2" fill="#0f0b08"/>
+        <g transform="translate(-2 0)" fill="#9c9689">
+          <path d="M-4 -3 C-19 -21 -36 -9 -19 3 Z">
+            <animateTransform attributeName="transform" type="rotate" values="-12 0 0;18 0 0;-12 0 0" dur="0.34s" begin="0.55s" repeatCount="10"/>
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Hero typography -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.65s" begin="0.15s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" begin="0.15s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+    <text x="64" y="136" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" letter-spacing="3.6">PYTHON DEVELOPER  ·  PRODUCT BUILDER  ·  INDIA</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.75s" begin="0.3s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.8s" begin="0.3s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+    <text x="64" y="218" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="76">Harsh Tiwari</text>
+  </g>
+  <line x1="64" y1="240" x2="148" y2="240" stroke="#b8645b" stroke-width="2" stroke-dasharray="84" stroke-dashoffset="84">
+    <animate attributeName="stroke-dashoffset" from="84" to="0" dur="0.65s" begin="0.55s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+  </line>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.62s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.7s" begin="0.62s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+    <text x="64" y="280" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="21.5" font-style="italic">I create useful digital products and data tools.</text>
+    <text x="64" y="313" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14.5">Combining AI-assisted workflows with hands-on Python, SQL &amp; automation.</text>
+  </g>
+
+  <!-- Hero metadata strip -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.65s" begin="0.85s" fill="freeze"/>
+    <line x1="64" y1="348" x2="720" y2="348" stroke="#2d251d" stroke-width="1"/>
+    <text x="64" y="374" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5" letter-spacing="2">PROFILE</text>
+    <text x="64" y="396" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">Developer &amp; Builder</text>
+    <line x1="258" y1="364" x2="258" y2="402" stroke="#2d251d" stroke-width="1"/>
+    <text x="282" y="374" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5" letter-spacing="2">SHIPPED</text>
+    <text x="282" y="396" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">66 projects</text>
+    <line x1="428" y1="364" x2="428" y2="402" stroke="#2d251d" stroke-width="1"/>
+    <text x="452" y="374" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5" letter-spacing="2">FOCUS</text>
+    <text x="452" y="396" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">Data, automation &amp; products</text>
+  </g>
+
+  <!-- Divider into Practice & Journey -->
+  <line x1="64" y1="456" x2="1136" y2="456" stroke="#4a3f34" stroke-width="1.2" stroke-dasharray="1072" stroke-dashoffset="1072">
+    <animate attributeName="stroke-dashoffset" from="1072" to="0" dur="0.95s" begin="0.35s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+  </line>
+
+  <!-- ================= PRACTICE & JOURNEY ================= -->
+  <g stroke="#2d251d" stroke-width="1" fill="none">
+    <line x1="418" y1="490" x2="418" y2="800"/>
+    <line x1="786" y1="490" x2="786" y2="800"/>
+  </g>
+
+  <!-- Column headers -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" fill="#b8645b" letter-spacing="2.8" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.45s" fill="freeze"/>
+    <text x="64" y="502">01 · SERVICES</text>
+    <line x1="64" y1="513" x2="94" y2="513" stroke="#b8645b" stroke-width="1.4"/>
+    <text x="444" y="502">02 · AI-ASSISTED BUILDING</text>
+    <line x1="444" y1="513" x2="474" y2="513" stroke="#b8645b" stroke-width="1.4"/>
+    <text x="814" y="502">03 · CODING JOURNEY</text>
+    <line x1="814" y1="513" x2="844" y2="513" stroke="#b8645b" stroke-width="1.4"/>
+  </g>
+
+  <!-- Column 1: Services -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.55s" fill="freeze"/>
+    <text x="64" y="556" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="25.5">Websites &amp; applications</text>
+    <text x="64" y="592" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14.5">
+      <tspan x="64" dy="0">Complete digital products, from</tspan>
+      <tspan x="64" dy="23">intuitive interfaces to reliable</tspan>
+      <tspan x="64" dy="23">data workflows &amp; clean structure.</tspan>
+    </text>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8a7d6c">
+      <text x="64" y="694"><tspan fill="#b8645b">—</tspan>  Maintainable Python &amp; web apps</text>
+      <text x="64" y="724"><tspan fill="#b8645b">—</tspan>  Dashboards &amp; automated pipelines</text>
+      <text x="64" y="754"><tspan fill="#b8645b">—</tspan>  Thoughtful UX &amp; clear architecture</text>
+    </g>
+  </g>
+
+  <!-- Column 2: AI-assisted building -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.68s" fill="freeze"/>
+    <text x="444" y="556" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="25.5">Prototype &amp; improve</text>
+    <text x="444" y="592" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14.5">
+      <tspan x="444" dy="0">Modern AI-accelerated workflows</tspan>
+      <tspan x="444" dy="23">to prototype faster while keeping</tspan>
+      <tspan x="444" dy="23">quality &amp; usefulness in focus.</tspan>
+    </text>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8a7d6c">
+      <text x="444" y="694"><tspan fill="#b8645b">—</tspan>  Plan first, learn fast, ship daily</text>
+      <text x="444" y="724"><tspan fill="#b8645b">—</tspan>  Engineering judgment &amp; review</text>
+      <text x="444" y="754"><tspan fill="#b8645b">—</tspan>  Iterative, real-world execution</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Coding journey timeline -->
+  <line x1="822" y1="548" x2="822" y2="752" stroke="#4a3f34" stroke-width="1.3" stroke-dasharray="204" stroke-dashoffset="204">
+    <animate attributeName="stroke-dashoffset" from="204" to="0" dur="1.0s" begin="0.72s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+  </line>
+  <g font-family="Georgia,'Palatino Linotype','Book Antiqua',serif">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.75s" fill="freeze"/>
+      <circle cx="822" cy="548" r="3.8" fill="#b8645b"/>
+      <text x="840" y="553" fill="#e6dcc7" font-size="15.5">First steps</text>
+      <text x="840" y="574" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12">Programming &amp; problem-solving</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.9s" fill="freeze"/>
+      <circle cx="822" cy="616" r="3.8" fill="#b8645b"/>
+      <text x="840" y="621" fill="#e6dcc7" font-size="15.5">Python &amp; data</text>
+      <text x="840" y="642" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12">CLI tools, SQL &amp; analysis</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.05s" fill="freeze"/>
+      <circle cx="822" cy="684" r="3.8" fill="#b8645b"/>
+      <text x="840" y="689" fill="#e6dcc7" font-size="15.5">AI-assisted builds</text>
+      <text x="840" y="710" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12">Shipped with Lovable &amp; Base44</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.2s" fill="freeze"/>
+      <circle cx="822" cy="752" r="5" fill="none" stroke="#b8645b" stroke-width="1.4" opacity="0">
+        <animate attributeName="r" values="4;11;4" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0;0.8" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="822" cy="752" r="4.2" fill="#b8645b"/>
+      <text x="840" y="757" fill="#e6dcc7" font-size="15.5">Now</text>
+      <text x="840" y="778" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12">Building, automating &amp; improving</text>
+    </g>
+  </g>
+
+  <!-- Divider into Selected Work -->
+  <line x1="64" y1="836" x2="1136" y2="836" stroke="#4a3f34" stroke-width="1.2"/>
+
+  <!-- ================= SELECTED WORK ================= -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.45s" fill="freeze"/>
+    <text x="64" y="882" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.8">04 · SELECTED WORK</text>
+    <text x="1136" y="882" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.2" text-anchor="end">06 FEATURED  ·  66 TOTAL PROJECTS</text>
+  </g>
+  <line x1="64" y1="900" x2="1136" y2="900" stroke="#2d251d" stroke-width="1"/>
+  <line x1="600" y1="900" x2="600" y2="1266" stroke="#2d251d" stroke-width="1"/>
+  <line x1="64" y1="1022" x2="568" y2="1022" stroke="#2d251d" stroke-width="1"/>
+  <line x1="632" y1="1022" x2="1136" y2="1022" stroke="#2d251d" stroke-width="1"/>
+  <line x1="64" y1="1144" x2="568" y2="1144" stroke="#2d251d" stroke-width="1"/>
+  <line x1="632" y1="1144" x2="1136" y2="1144" stroke="#2d251d" stroke-width="1"/>
+  <line x1="64" y1="1266" x2="1136" y2="1266" stroke="#2d251d" stroke-width="1"/>
+
+  <g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.55s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.55s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="64" y="938" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">Flowlytics</text>
+      <rect x="506.0" y="921" width="62.0" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="518.0" cy="931" r="2.7" fill="#b8645b"/>
+      <text x="527.0" y="934.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">LIVE</text>
+      <text x="64" y="966" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">All-in-one productivity &amp; data tracker for</text>
+      <text x="64" y="986" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">habits, metrics, and solo or shared work.</text>
+      <text x="64" y="1009" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">PRODUCTIVITY  ·  HABITS  ·  BASE44</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.65s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.65s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="632" y="938" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">InfluenceOrbit</text>
+      <rect x="1074.0" y="921" width="62.0" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="1086.0" cy="931" r="2.7" fill="#b8645b"/>
+      <text x="1095.0" y="934.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">LIVE</text>
+      <text x="632" y="966" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">Strategic influencer marketing agency connecting</text>
+      <text x="632" y="986" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">brands with vetted creators for ROI campaigns.</text>
+      <text x="632" y="1009" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">MARKETING  ·  INDIA  ·  LOVABLE</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.75s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.75s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="64" y="1060" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">Creonex Command Hub</text>
+      <rect x="506.0" y="1043" width="62.0" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="518.0" cy="1053" r="2.7" fill="#b8645b"/>
+      <text x="527.0" y="1056.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">LIVE</text>
+      <text x="64" y="1088" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">Centralized command hub dashboard to manage</text>
+      <text x="64" y="1108" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">workflows, operations, and daily tasks.</text>
+      <text x="64" y="1131" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">DASHBOARD  ·  OPS  ·  BASE44</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.85s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.85s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="632" y="1060" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">Monoline</text>
+      <rect x="1045.2" y="1043" width="90.8" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="1057.2" cy="1053" r="2.7" fill="#c99d56"/>
+      <text x="1066.2" y="1056.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">IN BUILD</text>
+      <text x="632" y="1088" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">Premium performance footwear brand &amp; storefront</text>
+      <text x="632" y="1108" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">for running, lifestyle, and trail shoes.</text>
+      <text x="632" y="1131" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">E-COMMERCE  ·  BRAND  ·  LOVABLE</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.95s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="0.95s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="64" y="1182" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">Daily Learning Companion</text>
+      <rect x="506.0" y="1165" width="62.0" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="518.0" cy="1175" r="2.7" fill="#8a7d6c"/>
+      <text x="527.0" y="1178.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">CODE</text>
+      <text x="64" y="1210" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">Zero-dependency Python CLI with streaks,</text>
+      <text x="64" y="1230" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">category stats, history, and 1,050 topics.</text>
+      <text x="64" y="1253" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">PYTHON  ·  CLI  ·  HABIT TRACKING</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="1.05s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.6s" begin="1.05s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="632" y="1182" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="23.5">Inventory Management System</text>
+      <rect x="1074.0" y="1165" width="62.0" height="20" rx="10" fill="#1a140f" stroke="#3a3026" stroke-width="0.9"/>
+      <circle cx="1086.0" cy="1175" r="2.7" fill="#8a7d6c"/>
+      <text x="1095.0" y="1178.4" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.2" letter-spacing="1.2" text-anchor="start">CODE</text>
+      <text x="632" y="1210" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">Object-oriented Python CLI keeping stock counts,</text>
+      <text x="632" y="1230" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="14">purchases, and product records in sync.</text>
+      <text x="632" y="1253" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="1.8">PYTHON  ·  CLI  ·  CRUD</text>
+    </g>
+  </g>
+
+  <!-- Centered editorial pull-quote -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.1s" fill="freeze"/>
+    <text x="600" y="1312" fill="#b6aa94" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="17.5" font-style="italic" text-anchor="middle">“Plan first, learn fast, then ship step by step.”</text>
+  </g>
+
+  <!-- Divider into Stack & Craft -->
+  <line x1="64" y1="1344" x2="1136" y2="1344" stroke="#4a3f34" stroke-width="1.2"/>
+
+  <!-- ================= STACK & CRAFT ================= -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.5s" fill="freeze"/>
+    <text x="64" y="1388" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.8">05 · STACK &amp; CRAFT</text>
+    <text x="1136" y="1388" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.2" text-anchor="end">TOOLS &amp; TECHNOLOGIES</text>
+  </g>
+  <line x1="64" y1="1404" x2="1136" y2="1404" stroke="#2d251d" stroke-width="1"/>
+  <line x1="414" y1="1426" x2="414" y2="1520" stroke="#2d251d" stroke-width="1"/>
+  <line x1="790" y1="1426" x2="790" y2="1520" stroke="#2d251d" stroke-width="1"/>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.65s" fill="freeze"/>
+    <text x="64" y="1436" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">Frontend &amp; Code</text>
+      <rect x="64.0" y="1450.0" width="68.6" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="98.3" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Python</text>
+      <rect x="140.6" y="1450.0" width="56.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="168.6" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">HTML</text>
+      <rect x="204.6" y="1450.0" width="56.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="232.6" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">CSS</text>
+      <rect x="268.6" y="1450.0" width="97.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="317.1" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">JavaScript</text>
+      <rect x="64.0" y="1486.0" width="61.5" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="94.8" y="1503.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">React</text>
+    <text x="440" y="1436" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">Data &amp; Automation</text>
+      <rect x="440.0" y="1450.0" width="56.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="468.0" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">SQL</text>
+      <rect x="504.0" y="1450.0" width="118.3" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="563.1" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Data Analysis</text>
+      <rect x="630.3" y="1450.0" width="97.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="678.8" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Dashboards</text>
+      <rect x="440.0" y="1486.0" width="111.2" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="495.6" y="1503.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Spreadsheets</text>
+    <text x="816" y="1436" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="16">Workflow &amp; Tools</text>
+      <rect x="816.0" y="1450.0" width="56.0" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="844.0" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Git</text>
+      <rect x="880.0" y="1450.0" width="68.6" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="914.3" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">GitHub</text>
+      <rect x="956.6" y="1450.0" width="75.7" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="994.5" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">VS Code</text>
+      <rect x="1040.3" y="1450.0" width="68.6" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="1074.6" y="1467.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Docker</text>
+      <rect x="816.0" y="1486.0" width="75.7" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="853.9" y="1503.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Lovable</text>
+      <rect x="899.7" y="1486.0" width="68.6" height="26" rx="13" fill="#1a140f" stroke="#3a3026" stroke-width="1"/><text x="934.0" y="1503.5" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" text-anchor="middle">Base44</text>
+  </g>
+
+  <!-- Divider into GitHub Activity -->
+  <line x1="64" y1="1548" x2="1136" y2="1548" stroke="#4a3f34" stroke-width="1.2"/>
+
+  <!-- ================= LIVE GITHUB ACTIVITY ================= -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.65s" fill="freeze"/>
+    <text x="64" y="1592" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.8">06 · GITHUB ACTIVITY</text>
+    <circle cx="242" cy="1588.5" r="3.4" fill="#b8645b">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1136" y="1592" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2.2" text-anchor="end">GELD-ZUERST  ·  AUTO-SYNCED EVERY 6H</text>
+  </g>
+  <line x1="64" y1="1608" x2="1136" y2="1608" stroke="#2d251d" stroke-width="1"/>
+
+  <!-- KPI strip -->
+  <g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.75s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.6s" begin="0.75s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="64.0" y="1639" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="2">CONTRIBUTIONS (1Y)</text>
+      <text x="64.0" y="1675" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="34">266</text>
+      <text x="64.0" y="1694" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11">124 commits · 7 PRs</text>
+    </g>
+    <line x1="332.0" y1="1624" x2="332.0" y2="1692" stroke="#2d251d" stroke-width="1"/>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.85s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.6s" begin="0.85s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="356.0" y="1639" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="2">PUBLIC REPOS</text>
+      <text x="356.0" y="1675" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="34">10</text>
+      <text x="356.0" y="1694" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11">1 follower</text>
+    </g>
+    <line x1="600.0" y1="1624" x2="600.0" y2="1692" stroke="#2d251d" stroke-width="1"/>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.95s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.6s" begin="0.95s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="624.0" y="1639" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="2">STARS EARNED</text>
+      <text x="624.0" y="1675" fill="#e6dcc7" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="34">1</text>
+      <text x="624.0" y="1694" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11">2 forks</text>
+    </g>
+    <line x1="868.0" y1="1624" x2="868.0" y2="1692" stroke="#2d251d" stroke-width="1"/>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="1.05s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" dur="0.6s" begin="1.05s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze"/>
+      <text x="892.0" y="1639" fill="#b8645b" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" letter-spacing="2">CURRENT STREAK</text>
+      <text x="892.0" y="1675" fill="#c99d56" font-family="Georgia,'Palatino Linotype','Book Antiqua',serif" font-size="34">4d</text>
+      <text x="892.0" y="1694" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11">Longest: 11d</text>
+    </g>
+  </g>
+  <line x1="64" y1="1708" x2="1136" y2="1708" stroke="#2d251d" stroke-width="1"/>
+
+  <!-- Contribution calendar -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="0.85s" fill="freeze"/>
+    <text x="64" y="1736" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="2">CONTRIBUTION CALENDAR</text>
+    <text x="1008" y="1736" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" text-anchor="end">Less</text>
+    <rect x="1016" y="1726" width="11" height="11" rx="2.2" fill="#1c1510"/><rect x="1032" y="1726" width="11" height="11" rx="2.2" fill="#4b2c27"/><rect x="1048" y="1726" width="11" height="11" rx="2.2" fill="#7c423a"/><rect x="1064" y="1726" width="11" height="11" rx="2.2" fill="#b06158"/><rect x="1080" y="1726" width="11" height="11" rx="2.2" fill="#e6dcc7"/>
+    <text x="1104" y="1736" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">More</text>
+      <text x="88.0" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Dec</text>
+      <text x="207.1" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Feb</text>
+      <text x="286.5" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Mar</text>
+      <text x="385.8" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Apr</text>
+      <text x="465.2" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">May</text>
+      <text x="564.4" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Jun</text>
+      <text x="643.8" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Jul</text>
+      <text x="723.2" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Aug</text>
+      <text x="822.5" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Sep</text>
+      <text x="901.9" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Oct</text>
+      <text x="981.3" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Nov</text>
+      <text x="1080.5" y="1757" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10">Dec</text>
+      <text x="64" y="1794.7" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5">M</text>      <text x="64" y="1831.1" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5">W</text>      <text x="64" y="1867.5" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5">F</text>
+  </g>
+  <g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.90s" fill="freeze"/><rect x="88.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="88.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.91s" fill="freeze"/><rect x="107.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="107.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.93s" fill="freeze"/><rect x="127.7" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="127.7" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.94s" fill="freeze"/><rect x="147.6" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="147.6" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.96s" fill="freeze"/><rect x="167.4" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="167.4" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.97s" fill="freeze"/><rect x="187.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="187.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.98s" fill="freeze"/><rect x="207.1" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="207.1" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.00s" fill="freeze"/><rect x="227.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="227.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.01s" fill="freeze"/><rect x="246.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="246.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="246.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="246.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="246.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="246.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="246.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.03s" fill="freeze"/><rect x="266.6" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="266.6" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.04s" fill="freeze"/><rect x="286.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="286.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.05s" fill="freeze"/><rect x="306.4" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="306.4" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.07s" fill="freeze"/><rect x="326.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="326.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="326.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="326.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="326.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="326.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="326.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.08s" fill="freeze"/><rect x="346.1" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="346.1" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="346.1" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="346.1" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="346.1" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="346.1" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="346.1" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.10s" fill="freeze"/><rect x="365.9" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="365.9" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.11s" fill="freeze"/><rect x="385.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="385.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.12s" fill="freeze"/><rect x="405.6" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="405.6" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.14s" fill="freeze"/><rect x="425.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="425.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.15s" fill="freeze"/><rect x="445.3" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="445.3" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.17s" fill="freeze"/><rect x="465.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="465.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="465.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="465.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="465.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="465.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="465.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.18s" fill="freeze"/><rect x="485.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="485.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.19s" fill="freeze"/><rect x="504.9" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="504.9" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.21s" fill="freeze"/><rect x="524.7" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="524.7" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.22s" fill="freeze"/><rect x="544.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="544.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="544.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="544.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="544.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="544.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="544.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.24s" fill="freeze"/><rect x="564.4" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="564.4" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.25s" fill="freeze"/><rect x="584.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="584.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.26s" fill="freeze"/><rect x="604.1" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="604.1" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.28s" fill="freeze"/><rect x="624.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="624.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="624.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="624.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="624.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="624.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="624.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.29s" fill="freeze"/><rect x="643.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="643.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="643.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="643.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="643.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="643.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="643.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.31s" fill="freeze"/><rect x="663.7" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="663.7" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="663.7" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="663.7" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="663.7" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="663.7" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="663.7" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.32s" fill="freeze"/><rect x="683.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="683.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="683.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="683.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="683.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="683.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="683.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.33s" fill="freeze"/><rect x="703.4" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="703.4" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.35s" fill="freeze"/><rect x="723.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="723.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="723.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="723.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="723.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="723.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="723.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.36s" fill="freeze"/><rect x="743.1" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="743.1" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="743.1" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="743.1" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="743.1" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="743.1" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="743.1" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.38s" fill="freeze"/><rect x="762.9" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="762.9" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.39s" fill="freeze"/><rect x="782.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="782.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.40s" fill="freeze"/><rect x="802.6" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="802.6" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="802.6" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="802.6" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="802.6" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="802.6" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="802.6" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.42s" fill="freeze"/><rect x="822.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="822.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="822.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="822.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="822.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="822.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="822.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.43s" fill="freeze"/><rect x="842.3" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="842.3" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="842.3" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="842.3" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="842.3" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="842.3" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="842.3" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.45s" fill="freeze"/><rect x="862.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="862.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="862.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="862.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="862.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="862.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="862.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.46s" fill="freeze"/><rect x="882.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="882.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="882.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="882.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="882.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="882.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="882.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.47s" fill="freeze"/><rect x="901.9" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="901.9" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="901.9" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="901.9" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="901.9" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="901.9" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="901.9" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.49s" fill="freeze"/><rect x="921.7" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="921.7" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="921.7" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="921.7" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="921.7" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="921.7" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="921.7" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.50s" fill="freeze"/><rect x="941.6" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="941.6" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="941.6" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="941.6" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="941.6" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="941.6" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="941.6" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.52s" fill="freeze"/><rect x="961.4" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="961.4" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="961.4" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="961.4" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="961.4" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="961.4" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="961.4" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.53s" fill="freeze"/><rect x="981.3" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="981.3" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="981.3" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="981.3" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="981.3" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="981.3" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="981.3" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.54s" fill="freeze"/><rect x="1001.1" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1001.1" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1001.1" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1001.1" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1001.1" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1001.1" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1001.1" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#b06158"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.56s" fill="freeze"/><rect x="1021.0" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1021.0" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1021.0" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1021.0" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1021.0" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1021.0" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1021.0" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.57s" fill="freeze"/><rect x="1040.8" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1040.8" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1040.8" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1040.8" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1040.8" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1040.8" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1040.8" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.59s" fill="freeze"/><rect x="1060.7" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1060.7" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1060.7" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1060.7" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1060.7" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1060.7" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1060.7" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.60s" fill="freeze"/><rect x="1080.5" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1080.5" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1080.5" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1080.5" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1080.5" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="1080.5" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1080.5" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.61s" fill="freeze"/><rect x="1100.3" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1100.3" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1100.3" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/><rect x="1100.3" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#b06158"/><rect x="1100.3" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1100.3" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1100.3" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#7c423a"/></g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="1.63s" fill="freeze"/><rect x="1120.2" y="1766.0" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1120.2" y="1784.2" width="13.8" height="13.8" rx="2.8" fill="#e6dcc7"/><rect x="1120.2" y="1802.4" width="13.8" height="13.8" rx="2.8" fill="#4b2c27"/><rect x="1120.2" y="1820.6" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1120.2" y="1838.8" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1120.2" y="1857.0" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/><rect x="1120.2" y="1875.2" width="13.8" height="13.8" rx="2.8" fill="#1c1510"/></g>
+  </g>
+
+  <!-- Top languages segmented bar -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.55s" begin="1.2s" fill="freeze"/>
+    <text x="64" y="1912" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9.5" letter-spacing="2">TOP LANGUAGES BY REPOSITORY WEIGHT</text>
+    <g clip-path="url(#lang-bar-clip)">
+      <rect x="64.0" y="1924.0" width="434.3" height="9.0" fill="#b8645b"/>
+      <rect x="498.3" y="1924.0" width="271.3" height="9.0" fill="#e6dcc7"/>
+      <rect x="769.6" y="1924.0" width="250.5" height="9.0" fill="#c99d56"/>
+      <rect x="1020.0" y="1924.0" width="62.4" height="9.0" fill="#74795f"/>
+      <rect x="1082.4" y="1924.0" width="53.6" height="9.0" fill="#8f8576"/>
+    </g>
+      <circle cx="68.0" cy="1951" r="3.8" fill="#b8645b"/><text x="78.0" y="1955" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5">Jupyter Notebook  39.7%</text>
+      <circle cx="267.6" cy="1951" r="3.8" fill="#e6dcc7"/><text x="277.6" y="1955" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5">TypeScript  24.8%</text>
+      <circle cx="424.0" cy="1951" r="3.8" fill="#c99d56"/><text x="434.0" y="1955" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5">Python  22.9%</text>
+      <circle cx="551.6" cy="1951" r="3.8" fill="#74795f"/><text x="561.6" y="1955" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5">JavaScript  5.7%</text>
+      <circle cx="700.8" cy="1951" r="3.8" fill="#8f8576"/><text x="710.8" y="1955" fill="#b6aa94" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5">HTML  4.9%</text>
+  </g>
+
+  <!-- ================= FOOTER / COLOPHON ================= -->
+  <line x1="64" y1="1982" x2="1136" y2="1982" stroke="#4a3f34" stroke-width="1"/>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.45s" fill="freeze"/>
+    <text x="64" y="2012" fill="#8a7d6c" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" letter-spacing="1.2">Harsh Tiwari · 19 · Product Builder · India</text>
+    <text x="600" y="2012" fill="#b6aa94" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle">harsh.tiwari7112@gmail.com</text>
+    <text x="1136" y="2012" fill="#8a7d6c" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" text-anchor="end">SYNCED 2026-12-22 05:25 UTC · GITHUB GRAPHQL API</text>
+  </g>
+</svg>

@@ -1,16 +1,18 @@
-name: Sync GitHub stats
+name: Sync GitHub profile & stats
 
-# Automatically regenerates assets/harsh-stats.svg with live GitHub metrics.
+# Regenerates the unified single-page profile SVGs (dark + light)
+# and assets/stats-data.json with live GitHub metrics every 6 hours.
 on:
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
-    paths:
-      - "scripts/sync_github_stats.py"
-      - ".github/workflows/github-stats.yml"
+    paths-ignore:
+      - "assets/harsh-profile.svg"
+      - "assets/harsh-profile-light.svg"
+      - "assets/stats-data.json"
 
 permissions:
   contents: write
@@ -24,20 +26,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate live GitHub stats SVG
+      - name: Generate unified profile SVGs with live GitHub stats
         run: python3 scripts/sync_github_stats.py --strict
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_STATS_USER: ${{ github.repository_owner }}
-      - name: Commit updated stats SVG
+      - name: Commit updated profile SVGs
         run: |
-          if [ -n "$(git status --porcelain assets/harsh-stats.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/harsh-profile.svg assets/harsh-profile-light.svg assets/stats-data.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/harsh-stats.svg
+            git add assets/harsh-profile.svg assets/harsh-profile-light.svg assets/stats-data.json
             git commit -m "chore: sync github stats [skip ci]"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
