@@ -27,14 +27,51 @@
 
 ## Things I've made
 
-<div align="center">
+### RepoPilot
+[**Explore public repositories before diving in**](https://github.com/Geld-zuerst/Repopilot) · *Private repository*
 
-| | |
-| --- | --- |
-| [![MedClaim AI](assets/card-medclaim-dark.svg#gh-dark-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=medclaim) [![MedClaim AI](assets/card-medclaim-light.svg#gh-light-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=medclaim) | [![Layerwise](assets/card-layerwise-dark.svg#gh-dark-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=layerwise) [![Layerwise](assets/card-layerwise-light.svg#gh-light-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=layerwise) |
-| [![News Insights](assets/card-newsbug-dark.svg#gh-dark-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=news) [![News Insights](assets/card-newsbug-light.svg#gh-light-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=news) | [![Mini CRM](assets/card-crm-dark.svg#gh-dark-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=crm) [![Mini CRM](assets/card-crm-light.svg#gh-light-mode-only)](https://github.com/Geld-zuerst?tab=repositories&q=crm) |
+A repository analysis workspace for inspecting public GitHub metadata, source trees, READMEs,
+dependencies, contributors, releases, and recent activity. Built with Next.js, React,
+TypeScript, Three.js, Django REST Framework, and SQLite.
 
-</div>
+### Flowlaytics
+[**A connected personal progress dashboard**](https://github.com/Geld-zuerst/Flowlaytics) · *Private repository*
+
+A calm frontend prototype for habits, goals, journaling, analytics, insights, and achievements.
+Currently a working Next.js/React interface with mock data; backend persistence is planned.
+
+### KisanDrishti AI
+[**Offline-first crop health support for farmers**](https://github.com/Geld-zuerst/kishandristi) · *Public*
+
+A mobile-first PWA for Bihar farmers with offline on-device crop disease inference, local
+reports, Hindi/English support, and an optional consent-based Gemini second opinion.
+Built with Vite, TypeScript, PWA tooling, and ONNX Runtime Web.
+
+### Sales Intelligence
+[**Turn sales data into customer and revenue insights**](https://github.com/Geld-zuerst/Sales_Intelligence) · *Public*
+
+A Python analytics pipeline that cleans multi-source sales data, calculates revenue and profit
+KPIs, performs RFM segmentation, identifies product and regional trends, and generates
+Matplotlib reports.
+
+### Daily Learning Companion
+[**A small CLI for building a consistent learning habit**](https://github.com/Geld-zuerst/Daily-learning-companion) · *Public*
+
+A zero-dependency Python CLI with 1,050 curated topics, streak and history tracking,
+category statistics, and a modular structure.
+
+### InfluenceOrbit
+[**Vite + React product workspace**](https://github.com/Geld-zuerst/influenceorbit-org) · *Private repository*
+
+A private TypeScript, React, Vite, shadcn-ui, and Tailwind project workspace originally
+created through Lovable.
+
+### Also in the lab
+
+- [Inventory Management System](https://github.com/Geld-zuerst/Inventory-Management-System) — Python CRUD, stock tracking, search, updates, and product management.
+- [Book Store](https://github.com/Geld-zuerst/Book-Store) — private HTML project.
+- [Portfolio Website](https://github.com/Geld-zuerst/Portfolio-Website) — private JavaScript portfolio project.
+- [python-learning](https://github.com/Geld-zuerst/python-learning) — Python and notebook learning space.
 
 <br>
 
