@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Harsh Tiwari — building useful things with code">
+  <rect width="1200" height="420" rx="28" fill="#f3ead6"/>
+  <circle cx="1060" cy="72" r="120" fill="#e7a94b" opacity=".22"/>
+  <circle cx="82" cy="390" r="150" fill="#b5342a" opacity=".10"/>
+  <g fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
+    <path d="M984 274c39-71 93-49 106-3 11 39-22 70-65 48-33-17-29-64 4-83"/>
+    <path d="M1018 350l33-53m-22 66 52-26"/>
+  </g>
+  <g fill="#b5342a">
+    <circle cx="936" cy="92" r="7"/><circle cx="968" cy="70" r="4"/><circle cx="910" cy="126" r="4"/>
+  </g>
+  <text x="64" y="86" fill="#6e6456" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="5">HELLO, INTERNET</text>
+  <text x="58" y="205" fill="#2b2622" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="800" letter-spacing="-4">I'm Harsh.</text>
+  <text x="64" y="270" fill="#2b2622" font-family="Georgia,serif" font-size="34">I make useful things out of code, data,</text>
+  <text x="64" y="314" fill="#2b2622" font-family="Georgia,serif" font-size="34">and “what if we tried this?”</text>
+  <rect x="64" y="350" width="318" height="3" rx="2" fill="#b5342a"/>
+</svg>
