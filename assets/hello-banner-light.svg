@@ -1,16 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Harsh Tiwari — building useful things with code">
   <rect width="1200" height="420" rx="28" fill="#f3ead6"/>
-  <circle cx="1060" cy="72" r="120" fill="#e7a94b" opacity=".22"/>
+  <circle cx="1060" cy="72" r="120" fill="#e7a94b" opacity=".22">
+    <animate attributeName="r" values="112;128;112" dur="5s" repeatCount="indefinite"/>
+  </circle>
   <circle cx="82" cy="390" r="150" fill="#b5342a" opacity=".10"/>
   <g fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
     <path d="M984 274c39-71 93-49 106-3 11 39-22 70-65 48-33-17-29-64 4-83"/>
     <path d="M1018 350l33-53m-22 66 52-26"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
   </g>
   <g fill="#b5342a">
-    <circle cx="936" cy="92" r="7"/><circle cx="968" cy="70" r="4"/><circle cx="910" cy="126" r="4"/>
+    <circle cx="936" cy="92" r="7"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="968" cy="70" r="4"><animate attributeName="opacity" values="1;.25;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="910" cy="126" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="2.2s" begin=".4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;.12;1" dur="1.2s" fill="freeze"/>
+    <rect x="774" y="82" width="104" height="34" rx="17" fill="#fff" stroke="#d9cfbd"/>
+    <circle cx="796" cy="99" r="5" fill="#b5342a"/>
+    <text x="810" y="104" fill="#544b41" font-family="Arial,Helvetica,sans-serif" font-size="13">idea</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;.18;1" dur="1.6s" begin=".25s" fill="freeze"/>
+    <rect x="832" y="130" width="126" height="34" rx="17" fill="#fff" stroke="#d9cfbd"/>
+    <circle cx="854" cy="147" r="5" fill="#e7a94b"/>
+    <text x="868" y="152" fill="#544b41" font-family="Arial,Helvetica,sans-serif" font-size="13">prototype</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;.22;1" dur="1.8s" begin=".5s" fill="freeze"/>
+    <rect x="760" y="178" width="112" height="34" rx="17" fill="#fff" stroke="#d9cfbd"/>
+    <circle cx="782" cy="195" r="5" fill="#2b2622"/>
+    <text x="796" y="200" fill="#544b41" font-family="Arial,Helvetica,sans-serif" font-size="13">launch</text>
   </g>
   <text x="64" y="86" fill="#6e6456" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="5">HELLO, INTERNET</text>
-  <text x="58" y="205" fill="#2b2622" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="800" letter-spacing="-4">I'm Harsh.</text>
+  <text x="58" y="205" fill="#2b2622" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="800" letter-spacing="-4" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".8s" begin=".15s" fill="freeze"/>
+    <animate attributeName="x" from="78" to="58" dur=".8s" begin=".15s" fill="freeze"/>I'm Harsh.
+  </text>
   <text x="64" y="270" fill="#2b2622" font-family="Georgia,serif" font-size="34">I make useful things out of code, data,</text>
   <text x="64" y="314" fill="#2b2622" font-family="Georgia,serif" font-size="34">and “what if we tried this?”</text>
   <rect x="64" y="350" width="318" height="3" rx="2" fill="#b5342a"/>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" rx="24" fill="#f4f1e8"/>
+  <rect x="20" y="20" width="560" height="300" rx="18" fill="#fff" stroke="#d8d0c1"/>
+  <rect x="20" y="20" width="118" height="300" rx="18" fill="#20231f"/>
+  <circle cx="49" cy="52" r="9" fill="#c95b45"/><text x="66" y="58" fill="#fff" font-family="Arial" font-size="15" font-weight="700">Flowlytics</text>
+  <g fill="#777c74" font-family="Arial" font-size="12"><text x="42" y="105">Overview</text><text x="42" y="145">Habits</text><text x="42" y="185">Goals</text><text x="42" y="225">Analytics</text></g>
+  <text x="164" y="62" fill="#20231f" font-family="Arial" font-size="22" font-weight="700">Good morning, Harsh</text>
+  <rect x="164" y="84" width="126" height="76" rx="12" fill="#edf2ea"/><text x="178" y="108" fill="#777" font-family="Arial" font-size="11">Habit streak</text><text x="178" y="143" fill="#20231f" font-family="Arial" font-size="30" font-weight="700">12</text>
+  <rect x="302" y="84" width="126" height="76" rx="12" fill="#f8eee7"/><text x="316" y="108" fill="#777" font-family="Arial" font-size="11">Goals active</text><text x="316" y="143" fill="#20231f" font-family="Arial" font-size="30" font-weight="700">5</text>
+  <rect x="440" y="84" width="118" height="76" rx="12" fill="#eaf0f5"/><text x="454" y="108" fill="#777" font-family="Arial" font-size="11">Momentum</text><text x="454" y="143" fill="#20231f" font-family="Arial" font-size="30" font-weight="700">86%</text>
+  <rect x="164" y="182" width="394" height="112" rx="14" fill="#faf9f5" stroke="#e1dccf"/>
+  <g fill="#c95b45"><rect x="188" y="253" width="18" height="20" rx="3"/><rect x="236" y="232" width="18" height="41" rx="3"/><rect x="284" y="217" width="18" height="56" rx="3"/><rect x="332" y="240" width="18" height="33" rx="3"/><rect x="380" y="204" width="18" height="69" rx="3"/><rect x="428" y="224" width="18" height="49" rx="3"/><rect x="476" y="194" width="18" height="79" rx="3"/></g>
+  <path d="M197 263 C230 245 260 260 293 223 S370 235 389 273 S470 210 485 273" fill="none" stroke="#20231f" stroke-width="3">
+    <animate attributeName="stroke-dasharray" values="0 600;600 0" dur="3s" fill="freeze"/>
+  </path>
+  <text x="300" y="330" fill="#777" font-family="Arial" font-size="9">Stylized interface preview</text>
+</svg>

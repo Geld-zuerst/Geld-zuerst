@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" rx="24" fill="#e9e7e1"/>
+  <text x="42" y="55" fill="#141414" font-family="Arial" font-size="14" font-weight="700" letter-spacing="4">MONOLINE</text>
+  <text x="42" y="114" fill="#141414" font-family="Georgia" font-size="42" font-weight="700">Built for the</text>
+  <text x="42" y="158" fill="#141414" font-family="Georgia" font-size="42" font-style="italic">relentless.</text>
+  <rect x="42" y="188" width="124" height="40" rx="20" fill="#141414"/><text x="65" y="213" fill="#fff" font-family="Arial" font-size="12">Shop footwear</text>
+  <g transform="translate(330 72)">
+    <ellipse cx="124" cy="198" rx="112" ry="18" fill="#c8c4bb"/>
+    <path d="M25 166 C55 150 82 121 105 78 C119 52 134 45 150 70 C170 102 190 124 223 151 C232 159 228 174 211 181 L49 181 C27 181 18 174 25 166Z" fill="#fff" stroke="#141414" stroke-width="3">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M50 157 C95 148 153 148 212 158" fill="none" stroke="#141414" stroke-width="3"/>
+  </g>
+  <text x="42" y="326" fill="#777" font-family="Arial" font-size="9">Stylized storefront preview · in build</text>
+</svg>

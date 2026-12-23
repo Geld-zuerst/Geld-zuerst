@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" rx="24" fill="#18141f"/>
+  <circle cx="505" cy="66" r="92" fill="#6d4aff" opacity=".22"><animate attributeName="r" values="82;105;82" dur="5s" repeatCount="indefinite"/></circle>
+  <text x="42" y="58" fill="#fff" font-family="Arial" font-size="16" font-weight="700">InfluenceOrbit</text>
+  <rect x="42" y="82" width="516" height="220" rx="18" fill="#251f31" stroke="#493e63"/>
+  <text x="68" y="122" fill="#fff" font-family="Arial" font-size="27" font-weight="700">Campaigns that</text>
+  <text x="68" y="158" fill="#fff" font-family="Arial" font-size="27" font-weight="700">move culture.</text>
+  <rect x="68" y="184" width="132" height="38" rx="19" fill="#7d5cff"/><text x="91" y="208" fill="#fff" font-family="Arial" font-size="12">Explore creators</text>
+  <g transform="translate(360 112)">
+    <circle cx="74" cy="54" r="42" fill="#f2a65a" opacity=".9"/>
+    <circle cx="38" cy="100" r="32" fill="#ec6a82" opacity=".9"/>
+    <circle cx="112" cy="106" r="28" fill="#62c5b8" opacity=".9"/>
+    <circle cx="74" cy="54" r="42" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 74 54" to="360 74 54" dur="12s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="42" y="326" fill="#aaa1bd" font-family="Arial" font-size="9">Stylized interface preview</text>
+</svg>

@@ -27,51 +27,51 @@
 
 ## Things I've made
 
-### RepoPilot
-[**Explore public repositories before diving in**](https://github.com/Geld-zuerst/Repopilot) · *Private repository*
+### Live products
 
-A repository analysis workspace for inspecting public GitHub metadata, source trees, READMEs,
-dependencies, contributors, releases, and recent activity. Built with Next.js, React,
-TypeScript, Three.js, Django REST Framework, and SQLite.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://flowlytics.base44.app/">
+        <img src="assets/preview-flowlytics.svg" width="100%" alt="Stylized Flowlytics interface preview">
+      </a>
+      <strong><a href="https://flowlytics.base44.app/">Flowlytics</a></strong><br>
+      Productivity and habit data, brought into one calmer workspace.
+    </td>
+    <td width="50%" align="center">
+      <a href="https://influenceorbit-org.lovable.app">
+        <img src="assets/preview-influenceorbit.svg" width="100%" alt="Stylized InfluenceOrbit interface preview">
+      </a>
+      <strong><a href="https://influenceorbit-org.lovable.app">InfluenceOrbit</a></strong><br>
+      Strategic creator and brand campaign discovery.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://creonex-command-hub.base44.app">
+        <img src="assets/preview-creonex.svg" width="100%" alt="Stylized Creonex Command Hub interface preview">
+      </a>
+      <strong><a href="https://creonex-command-hub.base44.app">Creonex Command Hub</a></strong><br>
+      A centralized view for workflows, operations, and tasks.
+    </td>
+    <td width="50%" align="center">
+      <a href="https://monoline-1.lovable.app">
+        <img src="assets/preview-monoline.svg" width="100%" alt="Stylized Monoline storefront preview">
+      </a>
+      <strong><a href="https://monoline-1.lovable.app">Monoline</a></strong><br>
+      Premium performance footwear storefront, currently in build.
+    </td>
+  </tr>
+</table>
 
-### Flowlaytics
-[**A connected personal progress dashboard**](https://github.com/Geld-zuerst/Flowlaytics) · *Private repository*
+<sub>Interface previews are stylized representations, not screenshots.</sub>
 
-A calm frontend prototype for habits, goals, journaling, analytics, insights, and achievements.
-Currently a working Next.js/React interface with mock data; backend persistence is planned.
+### Strong public code projects
 
-### KisanDrishti AI
-[**Offline-first crop health support for farmers**](https://github.com/Geld-zuerst/kishandristi) · *Public*
-
-A mobile-first PWA for Bihar farmers with offline on-device crop disease inference, local
-reports, Hindi/English support, and an optional consent-based Gemini second opinion.
-Built with Vite, TypeScript, PWA tooling, and ONNX Runtime Web.
-
-### Sales Intelligence
-[**Turn sales data into customer and revenue insights**](https://github.com/Geld-zuerst/Sales_Intelligence) · *Public*
-
-A Python analytics pipeline that cleans multi-source sales data, calculates revenue and profit
-KPIs, performs RFM segmentation, identifies product and regional trends, and generates
-Matplotlib reports.
-
-### Daily Learning Companion
-[**A small CLI for building a consistent learning habit**](https://github.com/Geld-zuerst/Daily-learning-companion) · *Public*
-
-A zero-dependency Python CLI with 1,050 curated topics, streak and history tracking,
-category statistics, and a modular structure.
-
-### InfluenceOrbit
-[**Vite + React product workspace**](https://github.com/Geld-zuerst/influenceorbit-org) · *Private repository*
-
-A private TypeScript, React, Vite, shadcn-ui, and Tailwind project workspace originally
-created through Lovable.
-
-### Also in the lab
-
-- [Inventory Management System](https://github.com/Geld-zuerst/Inventory-Management-System) — Python CRUD, stock tracking, search, updates, and product management.
-- [Book Store](https://github.com/Geld-zuerst/Book-Store) — private HTML project.
-- [Portfolio Website](https://github.com/Geld-zuerst/Portfolio-Website) — private JavaScript portfolio project.
-- [python-learning](https://github.com/Geld-zuerst/python-learning) — Python and notebook learning space.
+- [**Daily Learning Companion**](https://github.com/Geld-zuerst/Daily-learning-companion) — a zero-dependency Python CLI with 1,050 curated topics, streak and history tracking, and category statistics.
+- [**Inventory Management System**](https://github.com/Geld-zuerst/Inventory-Management-System) — a modular, menu-driven Python CLI for product CRUD and inventory workflows.
+- [**Sales Intelligence**](https://github.com/Geld-zuerst/Sales_Intelligence) — a Python analytics pipeline for sales KPIs, RFM segmentation, regional/product trends, and Matplotlib reports.
+- [**KisanDrishti AI**](https://github.com/Geld-zuerst/kishandristi) — an offline-first PWA for crop-health support, on-device ONNX inference, local reports, and Hindi/English use.
 
 <br>
 
