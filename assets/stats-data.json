@@ -5,11 +5,11 @@
   "commits": 259,
   "prs": 9,
   "issues": 0,
-  "repos": 10,
+  "repos": 9,
   "stars": 1,
   "forks": 2,
   "followers": 1,
-  "current_streak": 5,
+  "current_streak": 0,
   "longest_streak": 11,
   "weeks": [
     [
@@ -485,6 +485,7 @@
       4,
       4,
       3,
+      0,
       0
     ]
   ],
@@ -546,25 +547,25 @@
   "langs": [
     [
       "Jupyter Notebook",
-      37.0
-    ],
-    [
-      "Python",
-      28.8
+      42.4
     ],
     [
       "TypeScript",
-      22.6
+      26.0
+    ],
+    [
+      "Python",
+      18.4
     ],
     [
       "JavaScript",
-      5.2
+      5.9
     ],
     [
       "HTML",
-      4.4
+      5.1
     ]
   ],
-  "updated_at": "2026-12-24 22:57 UTC",
+  "updated_at": "2026-12-25 06:03 UTC",
   "source": "GITHUB GRAPHQL API"
 }
