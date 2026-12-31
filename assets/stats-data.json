@@ -484,7 +484,8 @@
       1,
       1,
       1,
-      2
+      2,
+      0
     ]
   ],
   "week_starts": [
@@ -564,6 +565,6 @@
       7.0
     ]
   ],
-  "updated_at": "2026-12-30 19:34 UTC",
+  "updated_at": "2026-12-31 06:25 UTC",
   "source": "GITHUB GRAPHQL API"
 }
